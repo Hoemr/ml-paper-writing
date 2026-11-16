@@ -2,7 +2,7 @@
 
 This is the built-in successor to check-ref. It supports LaTeX with BibTeX or
 biblatex, Word manuscripts and supplied plain-text manuscripts/reference lists.
-It shares identity/support rules with [citation-workflow.md](citation-workflow.md).
+It shares identity/support rules with [citation-workflow.md](../citation-workflow.md).
 No separately installed skill is required.
 
 ## Activation, scope and write boundary

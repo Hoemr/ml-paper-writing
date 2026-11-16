@@ -3,14 +3,14 @@
 Use for Method, Approach, Model, System Design, problem formulation and the
 exposition surrounding mathematical results. This guide owns scientific
 organization; notation and algorithm formatting remain in
-[style-conventions.md](style-conventions.md), recipes in
-[algorithms.md](algorithms.md), and diagrams in [figure-workflow.md](figure-workflow.md).
+[style-conventions.md](../style-conventions.md), recipes in
+[algorithms.md](../algorithms.md), and diagrams in [figure.md](../workflows/figure.md).
 
 ## Recover the actual method before describing it
 
 Read the research question, current method, necessary equations, diagram or
 pseudocode, result identity and relevant implementation/configuration. Follow
-[evidence-workflow.md](evidence-workflow.md) for execution-source conflicts.
+[evidence-workflow.md](../evidence-workflow.md) for execution-source conflicts.
 Do not require all raw data for an ordinary language revision.
 
 Identify the smallest sufficient method description:
@@ -46,7 +46,7 @@ identify the requirement, explain the actual operation, and state the property
 its construction or evidence establishes. Relate stages through what one leaves
 for the next; do not invent a failure or component dependency to manufacture a
 story. Map promised properties through the existing evidence record and
-[claim-calibration.md](claim-calibration.md).
+[claim-calibration.md](../checks/claim-calibration.md).
 
 ## Develop the method in dependency order
 

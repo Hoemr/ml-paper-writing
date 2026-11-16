@@ -67,7 +67,7 @@ exact. Consequences:
   inside a `\foreach` cannot be checked, which is one more reason to name nodes
   semantically.
 
-Known limitation, stated in `references/figure-workflow.md` too: **paths are not instrumented**, so a
+Known limitation, stated in `references/workflows/figure.md` too: **paths are not instrumented**, so a
 line crossing a label is not detected. To measure a specific connector, wrap it:
 
 ```latex

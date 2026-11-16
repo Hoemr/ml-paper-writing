@@ -28,7 +28,8 @@ Rules for using it:
       only when necessary for this figure's purpose, not as copied method text.
 - [ ] No element is redundant with another (the necessity test: delete it — does
       the claim weaken?).
-- [ ] The figure does **not** look interchangeable with the baselines' figures.
+- [ ] The substantive difference is visible. In a matched comparison, the
+      shared silhouette is intentional and the changed field is identifiable.
 
 ## 2. Reading path
 
@@ -41,9 +42,11 @@ Rules for using it:
 
 - [ ] There is a **focal zone**, and it is the novel mechanism or decisive
       comparison — not merely the largest enclosing box.
-- [ ] The hero occupies ~45–60% of the height, or ≥1.5× the area of supports.
+- [ ] In a hero-and-supports composition, the hero occupies ~45–60% of the height
+      or ≥1.5× the area of supports. Matched comparisons use comparable rows;
+      do not enlarge only the proposed method.
 - [ ] Not an equal-weight card grid. If panels are equal, they carry genuinely
-      equal, distinct evidence.
+      equal, distinct evidence, or compare methods on the same shared scaffold.
 - [ ] No large empty region (> 3 cm × 2 cm). Thin lines do not count as filling it.
 - [ ] Content hull fills the canvas without crowding; the figure could not be
       substantially enlarged while keeping all routes.
@@ -56,8 +59,9 @@ Rules for using it:
       remember, and it is the hero, not an accident of layout.
 - [ ] **Real method objects, not only labels**: at least one embedded object
       (strip, distribution glyph, paired cards, profile) carries the method.
-- [ ] **Hierarchy stacks ≥ 2 levers** on the hero (size, weight, colour,
-      whitespace, stroke) — no lever acting alone.
+- [ ] **Hierarchy fits the figure's role**: a hero uses ≥2 emphasis levers;
+      a matched comparison uses alignment and local highlights without adding
+      disproportionate detail only to the proposed method.
 - [ ] **Style family is consistent**: one named family (flat journal / soft
       card) across the whole figure — no mixed corner radii, no second shadow
       weight, one accent role, ≤ 6 colour families, text never raw-saturated.
@@ -73,6 +77,20 @@ Rules for using it:
 - [ ] A state/sequence is drawn as a strip or sequence; an operator as a bounded verb.
 - [ ] Embedded plots sit **inside** their stage, not floating at its edge.
 - [ ] Abstraction levels are not mixed (neuron + layer + block in one figure).
+
+## 4b. Matched method comparison (when applicable)
+
+Use [experience 2](comparison-figures.md#final-comparison-checks) for this figure role.
+
+- [ ] Rows share an abstraction level; interaction units and each method's
+      native output granularity are explicit rather than forced to match.
+- [ ] Shared trajectory scalars repeat consistently; coefficient indices clearly
+      distinguish attempts from turns when both meanings occur.
+- [ ] A student–teacher discrepancy identifies both distributions and their
+      roles directly, rather than relying on unexplained colors.
+- [ ] An example highlight links the target decision, its evidence and output.
+- [ ] Extra inputs, interaction counts and omitted terms are stated accurately;
+      a shared silhouette does not imply equal compute or information access.
 
 ## 5. Edges
 

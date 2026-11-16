@@ -4,6 +4,10 @@ Use when a user supplies a figure to emulate, rejects an existing style, or asks
 for more visual objects in an LLM method figure. This is a conditional style
 profile, not a new universal palette.
 
+This is experience 1. For row-wise algorithm comparisons, use
+[experience 2: shared-pipeline comparisons](comparison-figures.md), which can
+reuse this palette while taking composition from a separate comparison image.
+
 ## Bundled visual reference
 
 ![User-supplied role-play, judge and moderator schematic](images/role-play-judge-moderator.png)

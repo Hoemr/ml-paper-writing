@@ -2,7 +2,7 @@
 """Mechanical style lint for ML-paper LaTeX sources.
 
 Covers the objectively checkable rules from references/style-conventions.md
-and references/reviewer-guidelines.md so the delivery audit (SKILL.md) can
+and references/checks/meaning-equivalence.md so the delivery audit (SKILL.md) can
 re-check them at delivery time instead of trusting rules read earlier in a
 long session. Judgment-call gates (over-claiming nuance, defensive writing,
 chapter patterns) stay with the fresh-context reviewer; this script only
@@ -72,32 +72,32 @@ RHETORIC = [
     (FLAG, r"\b(?:extensive|comprehensive)\s+(?:experimental\s+)?"
            r"(?:experiments|evaluations?|empirical\s+(?:study|studies|evaluations?))\b",
      "unsupported broadening: state what was run, on what scope "
-     "[writing-guide §Abstract/Introduction]"),
+     "[sections/abstract-and-title]"),
     (FLAG, r"\bdemonstrat\w+\s+the\s+(?:effectiveness|superiority|efficacy|"
            r"robustness)\b",
-     "claim without a stated comparator and scope [writing-guide §Experiments]"),
-    (FLAG, r"\bnovel\b",
-     "novelty adjective: replace with the actual distinction "
-     "[writing-guide §Evidence before prose]"),
-    (FLAG, r"\bstate[-\s]of[-\s]the[-\s]art\b",
-     "unsupported SOTA claim: replace with the supported statement "
-     "[reviewer-guidelines §Defensive writing]"),
+     "claim without a stated comparator and scope [sections/experiments-results]"),
+    (TRIAGE, r"\bnovel\b",
+     "novelty claim: keep when the sentence states the concrete distinction "
+     "[writing-principles §Concrete language]"),
+    (TRIAGE, r"\bstate[-\s]of[-\s]the[-\s]art\b",
+     "SOTA claim: keep when the named benchmark and comparison support it "
+     "[writing-principles §Strength-centered story]"),
     (FLAG, r"\bremarkable\s+(?:progress|improvements?|gains?|performance)\b",
-     "decorative intensifier [writing-guide §Reader expectations]"),
+     "decorative intensifier [writing-principles §Concrete language]"),
     (TRIAGE, r"\bsignificant(?:ly)?\b",
      "statistical claim? support it with a test and uncertainty units, or "
      "weaken the wording [style-conventions §Tables]"),
     (TRIAGE, r"\boptimal(?:ly)?\b",
-     "is this optimality proved or scoped? [reviewer-guidelines]"),
+     "is this optimality proved or scoped? [checks/meaning-equivalence]"),
     (TRIAGE, r"\bwe\s+(?:believe|stress|emphasize)\b",
      "rhetoric that argues with an imagined criticism "
-     "[reviewer-guidelines §Defensive writing]"),
+     "[writing-principles §Strength-centered story]"),
     (TRIAGE, r"\bIt\s+should\s+be\s+(?:noted|emphasized|stressed|mentioned)\b",
-     "empty reassurance pattern [reviewer-guidelines §Defensive writing]"),
+     "empty reassurance pattern [writing-principles §Strength-centered story]"),
     (TRIAGE, r"\bwe\s+(?:previously|originally)\s+\w+",
-     "internal revision diary in prose [reviewer-guidelines §Defensive writing]"),
+     "internal revision diary in prose [writing-principles §Strength-centered story]"),
     (TRIAGE, r"\bthe\s+first\s+(?:to|method|approach|work)\b",
-     "priority claim: verify against the closest work [reviewer-guidelines]"),
+     "priority claim: verify against the closest work [checks/meaning-equivalence]"),
 ]
 
 TAB_ENVS = ("tabular", "tabular*", "tabularx", "longtable", "longtabu")

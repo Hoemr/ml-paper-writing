@@ -78,7 +78,7 @@ and why it is true.** It is not an audit log, and it does not argue with itself.
 
 ## Figures
 
-- Method schematics and their captions: [figure-workflow.md](figure-workflow.md)
+- Method schematics and their captions: [figure.md](workflows/figure.md)
   owns the built-in construction and QA workflow, with supporting resources in
   `method-figure/`.
 - Measured plots: use the relevant plotting skill (such as `$nature-figure`)
@@ -150,47 +150,11 @@ gate for method schematics.
   recipes for `algorithmic`/`algpseudocode`/`algorithm2e`, and
   `scripts/audit_pseudocode.py`.
 
-## Prose and structure
+## Prose authority
 
-- **Prefer ordinary sentence boundaries.** Semicolons are occasional tools for
-  closely related independent clauses or an ambiguous complex list. Do not use
-  them as the default link between sentences, explanations, experimental settings,
-  or multiple facts in a caption. Avoid several semicolons within a paragraph.
-  Split clauses into complete sentences or use a precise conjunction when that
-  reads more naturally. Do not replace semicolons mechanically with commas and
-  create comma splices or sentence fragments.
-- **Use explanatory dashes sparingly.** Do not repeatedly insert explanations
-  with em dashes, TeX triple hyphens, or spaced en dashes. Prefer a complete
-  sentence, a colon introducing a needed explanation, or short parentheses.
-  Preserve genuine ranges, compound-name punctuation, mathematical minus signs,
-  and table placeholders. Equations and code syntax are not prose punctuation.
-- Apply these defaults to abstract, introduction, related work, methods,
-  results, captions, and appendix prose. Inspect each retained semicolon or
-  explanatory dash in context and keep it only when it improves clarity.
-  Preserve conditions, adverse evidence, and citation attachment.
-
-- For chapter patterns and rewriting, use [writing-guide.md](writing-guide.md).
-  The [shared writing standard](reviewer-guidelines.md#shared-writing-standard) governs
-  anti-defensive decisions throughout the paper; supporting examples live in
-  [reviewer-guidelines.md](reviewer-guidelines.md#defensive-writing-examples).
-- Keep author workflow commentary out of paper prose. Retain provenance,
-  preregistration, caveats and version distinctions when scientifically material;
-  explain them where the affected claim is assessed.
-- **Background must earn the questions.** Never open a paragraph with "This
-  paper asks three questions" after unrelated motivating prose. Show that the
-  surveyed lines each stop at the same boundary, then let the questions fall out
-  of that boundary.
-- Contributions are a short overview, not an inventory. Tie each to a supported
-  empirical finding, theoretical result, construction or resource; distinguish
-  proposed from evaluated work. No over-claiming, and no bold run-in unless the
-  venue's style uses one.
-- Attach citations to supported clauses. Group citations when all support the
-  same statement; split them when their claims differ. Support requires reading
-  the relevant source, not merely matching its title.
-- Keep exact experimental counts when they define scope and update them when
-  the scope changes. Avoid unsupported broadening to vague generality.
-- **Name and cite every artifact.** Every model, dataset, and benchmark named in
-  the experiments carries a citation at first use.
+Use [writing principles](writing-principles.md) for prose and punctuation, and the
+selected section guide for its information structure. This file owns notation,
+cross-references, tables, captions, algorithms and layout checks.
 
 ## The verification loop
 
@@ -207,20 +171,3 @@ gate for method schematics.
    source encoding separately: layout collisions can look like corrupted text.
    Full-width displays inserted into line-numbered two-column proofs deserve
    particular care; prefer column-width aligned derivations when they fit.
-
-
-## Prose rhythm and optional corpus comparison
-
-Remove a trailing participial clause when it merely restates significance
-(for example, “..., making the method effective”); preserve one that supplies
-a precise, supported operation or relation. Repeated connector-led sentences
-often indicate missing logical links: repair those links rather than targeting
-a connector quota. Use short sentences for genuine pivots when helpful, without
-forcing every sentence short or banning other lengths. Avoid canned insight
-announcements; let an observation's content carry its importance.
-
-For a concrete rhythm diagnosis or a requested exemplar comparison, use
-[bestpaper/README.md](bestpaper/README.md). Its percentiles describe a limited
-English award-paper corpus; they neither detect AI authorship nor establish
-prose quality. No fixed word/sentence counts, ban on conjectures, or obligation
-to remove scientifically necessary scope follows from those measurements.

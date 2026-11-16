@@ -6,7 +6,7 @@ tasks. In a writing request, identify important missing evidence without
 pretending to have produced it or requiring a new experiment before editing
 independent supported results.
 
-Apply the [shared writing standard](reviewer-guidelines.md#shared-writing-standard) while
+Apply [writing principles](../writing-principles.md#strength-centered-story) while
 selecting and organizing experiments. Center the strongest supported value;
 each main-text experiment should establish the claimed outcome, test the key
 mechanism, show value in the target scenario or distinguish an alternative
@@ -15,8 +15,8 @@ explanation. Move or condense material that has no role in that argument.
 ## Recover the evaluation and each comparison's purpose
 
 Read the main claims, current experimental text, source tables/plots and the
-method variant that generated them. Use [evidence-workflow.md](evidence-workflow.md)
-for provenance and [citation-workflow.md](citation-workflow.md) for source
+method variant that generated them. Use [evidence-workflow.md](../evidence-workflow.md)
+for provenance and [citation-workflow.md](../citation-workflow.md) for source
 attribution. A manuscript table can be the working source for a local rewrite;
 do not demand run logs unless needed to settle a concrete conflict.
 
@@ -39,7 +39,7 @@ Use the same claim/evidence map to select headline, supporting and table-only
 results. Claim → method → experiment/control links may be many-to-many. A
 headline number earns space because it establishes the central advance, not
 because it is the largest improvement. Check wording using
-[claim-calibration.md](claim-calibration.md) before interpreting a diagnostic
+[claim-calibration.md](../checks/claim-calibration.md) before interpreting a diagnostic
 as a mechanism or a controlled comparison as a general causal guarantee.
 
 ## Form research questions from the central claims
@@ -235,9 +235,9 @@ extended diagnostics and supporting derivations.
 
 Move detail without hiding a result that changes the central claim. Preserve
 unique definitions and point to the destination. Use
-[style-conventions.md](style-conventions.md#figures) for caption semantics, the
-[shared writing standard](reviewer-guidelines.md#shared-writing-standard) for narrative
-decisions, and [reviewer-guidelines.md](reviewer-guidelines.md) for examples.
+[style-conventions.md](../style-conventions.md#figures) for caption semantics, the
+[writing principles](../writing-principles.md#strength-centered-story) for narrative
+decisions, and [meaning-equivalence.md](../checks/meaning-equivalence.md) for examples.
 Do not append every unmeasured property to every result paragraph.
 
 ## Synthetic result rewrite

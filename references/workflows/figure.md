@@ -59,7 +59,7 @@ repeated object. Source naming alone is not proof of coverage.
 FigGenie contributes content-derived composition plans, stable repeated layouts
 with highlighted differences, and inspecting real print-size output. Its SVG/PPTX
 pipeline, separate JSON spec, mandatory brief approval, corpus statistics and
-thresholds are not imported. Provenance lives in [sources.md](sources.md).
+thresholds are not imported. Provenance lives in [sources.md](../sources.md).
 
 ## Why this exists
 
@@ -96,13 +96,13 @@ real defects. Passing `qa.sh` means "no known mechanical defect", never
 | New figure from a paper section | Steps 1 → 5 |
 | Fix collisions in an existing figure | Start at 3, but read 1 to check the contract still holds |
 | Restyle, match a reference, or respond to rejected aesthetics | Reopen the design contract in 1; do not preserve the rejected palette or composition by default |
-| Audit a finished figure | Use [method-figure/review-checklist.md](method-figure/review-checklist.md) only; do not redraw unasked |
+| Audit a finished figure | Use [method-figure/review-checklist.md](../method-figure/review-checklist.md); for a method comparison also apply [experience 2's comparison checks](../method-figure/comparison-figures.md#final-comparison-checks). Do not redraw unasked |
 
 Ask at most two or three questions, batched. Everything else: assume, state the
 assumption in one line, keep it cheap to reverse.
 
 For a Figure 1, method overview, or a reference-inspired restyle, read
-[method-figure/overview-first.md](method-figure/overview-first.md) before choosing
+[method-figure/overview-first.md](../method-figure/overview-first.md) before choosing
 labels. An overview should introduce the mechanism before asking the reader to
 learn its notation. Default to short concrete labels and visual objects, with no
 paper-specific equations or indexed variables. Familiar operators such as `+`
@@ -111,13 +111,20 @@ explicitly requested mathematical diagrams can use necessary, defined notation.
 
 When the user supplies a visual reference, its visual grammar takes precedence
 over a default palette or a previous user's style preference. Read
-[method-figure/reference-led-llm.md](method-figure/reference-led-llm.md) to extract
+[method-figure/reference-led-llm.md](../method-figure/reference-led-llm.md) to extract
 that grammar and map manuscript terminology and semantic graphic objects before
 drawing. A reference-led restyle must be visibly recognizable as such, not just
 pass the collision checker.
-That route includes a [bundled user-supplied reference PNG](method-figure/images/role-play-judge-moderator.png);
+That route includes a [bundled user-supplied reference PNG](../method-figure/images/role-play-judge-moderator.png);
 inspect the actual image when matching that style. For numerical selection,
 consider probabilities inside token cells rather than empty masks.
+
+For a **method comparison**, read
+[experience 2: shared-pipeline comparisons](../method-figure/comparison-figures.md).
+It bundles the GRPO/S2L-PO composition reference and an accepted original
+example. Keep shared structure and abstraction level aligned across methods;
+show the changed evidence source and output without expanding only your method.
+This route qualifies the hero-size and silhouette preferences below.
 
 ### 1. Freeze the design contract before drawing anything
 
@@ -163,9 +170,10 @@ Two rules that do most of the work:
 
 - **One figure, one job.** If you find yourself redrawing the same connector a
   third time, the figure is being asked to do two jobs. Split it.
-- **The figure must look different from the baselines' figures.** If your method
-  diagram is silhouetted the same as prior work, readers conclude there is no
-  novelty. Differentiate the novel module or zoom into it.
+- **Make the substantive difference visible.** In a standalone method overview,
+  emphasize the distinctive operation or zoom into it. In a matched comparison,
+  keep the common silhouette and abstraction stable, then highlight the changed
+  input, operation or output. Extra boxes only in your row are not novelty.
 
 One law that separates a method figure from a generic flowchart, and which
 applies in both style families:
@@ -179,7 +187,7 @@ applies in both style families:
 
 ### 2. Write the TikZ by construction
 
-Read [method-figure/by-construction.md](method-figure/by-construction.md) before the first `\node`. The short version:
+Read [method-figure/by-construction.md](../method-figure/by-construction.md) before the first `\node`. The short version:
 define spacing once, place by relative positioning, connect by node anchors, size
 containers with `fit`, wrap text with `text width`.
 
@@ -211,7 +219,7 @@ grids and label bounds still need the triage below; paths are not instrumented.
 
 ### 4. Review what the machine cannot see
 
-Read [method-figure/review-checklist.md](method-figure/review-checklist.md) and answer every item with evidence from
+Read [method-figure/review-checklist.md](../method-figure/review-checklist.md) and answer every item with evidence from
 the actual render. Then:
 
 - **A fresh, independent pass.** Spawn a blank-context agent to read only the
@@ -290,19 +298,20 @@ Stated plainly so it is not mistaken for coverage.
 
 | File | Read when |
 | --- | --- |
-| [method-figure/by-construction.md](method-figure/by-construction.md) | Before writing any TikZ. The idioms that make a figure editable |
-| [method-figure/constraints.md](method-figure/constraints.md) | When a rule needs justification, or you hit a defect not listed here |
-| [method-figure/ml-conventions.md](method-figure/ml-conventions.md) | Choosing budgets, palettes, arrow semantics, and what marks frozen vs trainable |
-| [method-figure/polish-style.md](method-figure/polish-style.md) | Every figure. The style families (flat journal vs soft card), the palette/typography/shadow kit with exact numbers, the composition laws, and the failure modes that make a figure look like default TikZ |
-| [method-figure/overview-first.md](method-figure/overview-first.md) | Figure 1, accessible method overviews, reference-inspired pastel schematics, or feedback that a figure has too many symbols or too much text |
-| [method-figure/reference-led-llm.md](method-figure/reference-led-llm.md) | A supplied reference, rejected palette, more LLM-style graphic elements, or terminology alignment with the manuscript |
-| [method-figure/cv-transformer-styles.md](method-figure/cv-transformer-styles.md) | When the user asks for ViT/Swin/Transformer/CV architecture styling, patch/token/window-attention diagrams, or a more polished CV-paper look |
-| [method-figure/venues.md](method-figure/venues.md) | Setting the canvas width and aspect for a specific venue |
-| [method-figure/review-checklist.md](method-figure/review-checklist.md) | Step 4, every time |
-| [method-figure/tikz-template.tex](method-figure/tikz-template.tex) | Starting a new flat-journal figure; copy the preamble and styles |
-| [method-figure/tikz-template-soft.tex](method-figure/tikz-template-soft.tex) | Starting a new soft-card figure (modern LLM/RL-report look) |
-| [method-figure/exemplars.md](method-figure/exemplars.md) | Choosing a composition; analysing what good figures do |
-| [method-figure/tooling.md](method-figure/tooling.md) | Export formats, QA-render flattening, and the SVG situation in this environment |
+| [method-figure/by-construction.md](../method-figure/by-construction.md) | Before writing any TikZ. The idioms that make a figure editable |
+| [method-figure/constraints.md](../method-figure/constraints.md) | When a rule needs justification, or you hit a defect not listed here |
+| [method-figure/ml-conventions.md](../method-figure/ml-conventions.md) | Choosing budgets, palettes, arrow semantics, and what marks frozen vs trainable |
+| [method-figure/polish-style.md](../method-figure/polish-style.md) | Every figure. The style families (flat journal vs soft card), the palette/typography/shadow kit with exact numbers, the composition laws, and the failure modes that make a figure look like default TikZ |
+| [method-figure/overview-first.md](../method-figure/overview-first.md) | Figure 1, accessible method overviews, reference-inspired pastel schematics, or feedback that a figure has too many symbols or too much text |
+| [method-figure/reference-led-llm.md](../method-figure/reference-led-llm.md) | A supplied reference, rejected palette, more LLM-style graphic elements, or terminology alignment with the manuscript |
+| [method-figure/comparison-figures.md](../method-figure/comparison-figures.md) | Experience 2: shared-pipeline comparisons, aligned abstraction, linked highlights and explicit output differences |
+| [method-figure/cv-transformer-styles.md](../method-figure/cv-transformer-styles.md) | When the user asks for ViT/Swin/Transformer/CV architecture styling, patch/token/window-attention diagrams, or a more polished CV-paper look |
+| [method-figure/venues.md](../method-figure/venues.md) | Setting the canvas width and aspect for a specific venue |
+| [method-figure/review-checklist.md](../method-figure/review-checklist.md) | Step 4, every time |
+| [method-figure/tikz-template.tex](../method-figure/tikz-template.tex) | Starting a new flat-journal figure; copy the preamble and styles |
+| [method-figure/tikz-template-soft.tex](../method-figure/tikz-template-soft.tex) | Starting a new soft-card figure (modern LLM/RL-report look) |
+| [method-figure/exemplars.md](../method-figure/exemplars.md) | Choosing a composition; analysing what good figures do |
+| [method-figure/tooling.md](../method-figure/tooling.md) | Export formats, QA-render flattening, and the SVG situation in this environment |
 
 ## Attribution
 
@@ -313,5 +322,5 @@ Synthesised from MIT-licensed sources — `0xE1337/thesis-figure-skill`,
 published venue style guides, the pgf-blur and arrows.meta documentation, and
 the accessibility literature. `Patrick-Healy/tikz-diagrams-skill` is
 **unlicensed** and `anthropics/skills` (canvas-design) informed prompt language
-only; neither contributed code or prose. See [method-figure/constraints.md](method-figure/constraints.md) for
+only; neither contributed code or prose. See [method-figure/constraints.md](../method-figure/constraints.md) for
 per-rule provenance.

@@ -12,7 +12,7 @@ bibliography and relevant source passages. For a local rewrite, use the
 supplied supported sources; do not turn it into an unsolicited field survey.
 When discovery is requested or a crucial gap requires it, search from the
 actual task, shared construction, assumptions and citation trails. Use
-[citation-workflow.md](citation-workflow.md) for identity and support.
+[citation-workflow.md](../citation-workflow.md) for identity and support.
 
 A compact internal comparison can help:
 

@@ -6,12 +6,12 @@ or restructuring, not as a mandatory questionnaire for a sentence edit.
 
 Choose the main intellectual deliverable rather than its buzzwords or venue.
 Mixed papers can use a primary and secondary route. L1–L8 labels are retrieval
-keys for the optional exemplar bank, not a quality hierarchy or exhaustive
+keys for the function-matched exemplar bank, not a quality hierarchy or exhaustive
 classification. Systems and survey routes remain available independently.
 
 | Type | Reader's route | Evidence that must carry the promise |
 | --- | --- | --- |
-| L1 Method improvement | Existing capability → concrete remaining difficulty → observation/design principle → operation → demonstrated benefit | Interpretable comparisons and diagnostics relevant to the claimed difference; no invented ablation requirement |
+| L1 Method improvement | Existing capability → concrete remaining difficulty → observation/design principle → operation → demonstrated benefit | Interpretable comparisons and diagnostics relevant to the claimed difference; diagnostics tied to actual design claims |
 | L2 New capability | Wanted operation and setting → what existing approaches enable → missing capability → construction → demonstration and scope | Evidence that the named capability is achieved; qualify “previously impossible” by verified prior work |
 | L3 Scaling/empirical regularity | Practical decision or open question → variables, response and budget → systematic observations → fitted relation/recipe → validation | Observed ranges, fitting/selection procedure and held-out tests if performed; no extrapolation beyond measured scope without support |
 | L4 Re-examination | Established belief and its evidence → precise question → discriminating test → findings → revised understanding | Faithful comparison with the original claim's setting; distinguish counterexample, reproduction failure and general refutation |
@@ -40,6 +40,6 @@ only when useful. Tension can be uncertainty or an open question; prior methods
 need not be portrayed as defective. Theory may lead with a result, resources with
 what they enable, and negative findings with the distinction they establish.
 
-For each route, preserve the principle that the contribution answers the opening
-question. No fixed paragraph count, contributions list, stance sentence, example
-scene, short-sentence quota or Figure 1 placement is required.
+For each route, make the contribution answer the opening question. Use the
+section guide's Best-Paper skeleton and the writing principles' rhythm targets
+as the drafting defaults. Match paragraph examples to the chosen route.

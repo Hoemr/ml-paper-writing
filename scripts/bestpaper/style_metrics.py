@@ -192,7 +192,7 @@ def band(value, d):
 
 
 def main():
-    print('Reference only: 55 award papers (2021-2025); not a venue rule, pass/fail gate or quality score. Use separate abstract/introduction inputs; LaTeX includes are not followed.')
+    print('Best-Paper style reference: 55 English award papers (2021-2025). Review percentiles against paragraph function. Use separate abstract/introduction inputs; LaTeX includes are not followed.')
     stats = load_stats()['style']
     for f in sys.argv[1:]:
         for sec, paras in sections(f).items():

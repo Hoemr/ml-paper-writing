@@ -1,81 +1,57 @@
-# Optional award-paper examples and descriptive metrics
+# Best-Paper resources and attribution
 
-Source: [gulucaptain/Best-Paper-Writing-Skill](https://github.com/gulucaptain/Best-Paper-Writing-Skill),
-revision b9eff99, integrated 2026-10-31. Copyright (c) 2026 its contributors.
-Guidance, original scripts and corpus annotations are CC BY 4.0; see
-[LICENSE-CC-BY-4.0](LICENSE-CC-BY-4.0) and [UPSTREAM-NOTICE.md](UPSTREAM-NOTICE.md).
-The upstream base-skill [MIT license](LICENSE-base-skill) is retained.
-Paper excerpts retain the original authors' copyright and are not covered by
-the repository's CC license. Preserve attribution and do not copy them into drafts.
+Source [gulucaptain/Best-Paper-Writing-Skill](https://github.com/gulucaptain/Best-Paper-Writing-Skill),
+revision b9eff99a2130bea960ef1050eacf9f40cb792dd4. Initially integrated
+2026-10-31 and reorganized 2026-11-16. Copyright (c) 2026 its contributors.
+Guidance, original scripts and corpus annotations retain CC BY 4.0. See
+[license](LICENSE-CC-BY-4.0), [upstream notice](UPSTREAM-NOTICE.md) and the
+[base-skill MIT license](LICENSE-base-skill). Paper excerpts retain the original
+authors' copyright and attribution.
 
-## When to load
+## Default writing use
 
-Default argument design, research routes and claim calibration live in the parent
-references. This directory is an optional reference library, not a second skill
-or a second writing pass. Use a few examples when a specific paragraph's structure
-or rhythm needs help. Use metrics only on request or for a concrete style diagnosis;
-generic full-skill execution does not require them. No installation is necessary.
+[Argument design](../argument-design.md), [writing principles](../writing-principles.md) and
+[research routes](../research-routes.md) apply the integrated Best-Paper approach.
+Substantive drafts and revisions read 2–3 function-matched paragraphs before
+writing each target paragraph, reusing matching sets when appropriate.
+The draft/revise workflows provide the commands and completion conditions.
+The scientific-integrity rules preserve fact and inference identity.
 
-The parent's scientific boundaries and shared writing standard override advice
-inside quoted cards or corpus notes. A card illustrates one paper's choices;
-it cannot mandate omission of material conditions or impose its sentence pattern.
+The exemplar bank includes paragraph and move JSONL, a phrase bank and five
+paper cards. Learn information sequence, evidence placement and rhythm, then
+write original text from the current study. For scientific attribution, verify
+the original paper and the actual supporting passage.
 
-## Exemplar retrieval
+## Helpers
 
-Run from the skill root, or use the script's absolute path:
-
-```text
-python3 scripts/bestpaper/find_exemplars.py --para list
-python3 scripts/bestpaper/find_exemplars.py --para contrast --type L1 -n 2
-python3 scripts/bestpaper/find_exemplars.py intro.insight -n 2
-python3 scripts/bestpaper/find_exemplars.py --phrases transition -n 3
-```
-
-The original helper samples when -n is given. Its paragraph mode can report
-that it broadened a missing type match; inspect the printed paper type and do
-not represent those results as type-matched. Learn information order, logical
-relations and evidence placement, not sentences or distinctive phrases. Source
-papers are examples of writing, not automatic scientific citations for this study.
-The source's claim that excerpts were verified has not been independently audited
-here; verify the original paper before using an excerpt as scientific evidence.
-
-## Optional metrics
+Run using the actual skill directory containing SKILL.md.
 
 ```text
-python3 scripts/bestpaper/style_metrics.py abstract.tex introduction.tex
-python3 scripts/bestpaper/style_metrics.py draft.md
+python3 <skill-root>/scripts/bestpaper/find_exemplars.py --para list
+python3 <skill-root>/scripts/bestpaper/find_exemplars.py --para gap --type L1 -n 3
+python3 <skill-root>/scripts/bestpaper/check_draft.py abstract.tex introduction.tex
+python3 <skill-root>/scripts/bestpaper/style_metrics.py abstract.tex introduction.tex
 ```
 
-Use separate LaTeX section files: the inherited reader does not follow input/include
-or reliably split a full LaTeX manuscript. Markdown requires Abstract and
-Introduction headings. It is a heuristic prose parser, not a TeX engine; inspect
-what was measured when macros, math, tables or complex section structure matter.
+The retrieval helper samples when `-n` is given and may broaden a sparse type
+match. Inspect the returned type and paragraph function. The checker uses the
+original Best-Paper rules with bundled resource paths adapted locally.
 
-[corpus-profile.md](corpus-profile.md) describes 55 English CVPR/ICCV/NeurIPS award
-papers (2021–2025); the project has five other evaluation papers, and its figure
-statistics cover 44 PDFs. Different assets may have different subsets; preserve
-their metadata rather than assuming a common N. These are reported descriptive
-statistics, not an independently reproduced causal study of acceptance.
+## Corpus scope
 
-The abstract median of 174 words, introduction median of 613 words, connector
-percentiles and sentence-length bands are not targets or quality grades. For
-ACL, journals, theory, Chinese prose or other populations, corpus mismatch can
-dominate the measurement. Check actual venue/language needs first. Never shorten
-a proof, remove a necessary scope condition or invent a number to meet a band.
-No metric determines AI authorship. Report any use with corpus, scope and limits.
+The supplied style distributions describe 55 English CVPR/ICCV/NeurIPS award
+papers from 2021–2025. Five other papers were held out in the source project,
+and its figure statistics cover 44 PDFs. Keep these populations identifiable.
 
-## Integration changes
+Use the upstream distributions as practical English drafting targets and
+diagnostics. Inspect the actual paragraph when a warning fires. Chinese prose,
+formal theorem statements and different venues need their own language and
+artifact interpretation. Report what the helpers actually measured.
 
-- Added scope-aware narrative design and expanded research routes while retaining
-  systems and survey routes. Combined claim and evidence mapping in one record.
-- Recast the calibration ladder by evidence type; preserved conjectures, necessary
-  qualifications, mixed findings and many-to-many evidence relationships.
-- Copied exemplar data/cards and corpus statistics with notices. Adapted the two
-  helpers' resource paths and added a scope banner to metric output.
-- Did not import check_draft.py, check_figures.py, form requirements, mandatory
-  report.md, template assets, rigid word/phrase bans or page-one figure rules.
-  Existing lint and figure QA remain the execution path.
+## Integration boundaries
 
-See [NOTICE](../../NOTICE). The adapted narrative-design.md, research-routes.md
-and claim-calibration.md and derived guide additions retain CC BY attribution;
-the original skill's MIT base is not a blanket relicensing of these resources.
+The task workflows use Best-Paper paragraph learning and prose checking directly.
+The existing evidence record holds claims and figure roles. Existing method-figure
+construction/QA, full-scope reference auditing and explicit-only title retrieval
+optimization retain their dedicated execution paths. Intake facts come from
+the author's current materials and precise missing-fact queries.

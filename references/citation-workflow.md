@@ -67,7 +67,7 @@ manager fields and the manuscript's bibliography backend.
 
 ## Existing-reference audits
 
-Use the built-in [reference-audit.md](reference-audit.md) for full-paper work
+Use the built-in [reference-audit.md](workflows/reference-audit.md) for full-paper work
 and requested existing-reference audits. It owns inventory, complete coverage,
 identity verification, claim-support assessment and the audit report. Reuse
 evidence gathered when adding references; do not run duplicate audits.

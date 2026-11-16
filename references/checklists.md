@@ -46,10 +46,10 @@ to another year or treat recommended choices as mandates.
 - Required sections, disclosures and forms follow the exact official policy.
 - Source compiles; new undefined references/citations and layout overflow are fixed.
 - Figures have captions and final-size visual review; method-figure rules remain
-  in the built-in [figure-workflow.md](figure-workflow.md) module.
+  in the built-in [figure.md](workflows/figure.md) module.
 - Anonymous artifacts follow venue policy without deleting scientifically needed
   self-citations. Supplementary material and reproducibility instructions are coherent.
 
 Use [templates/README.md](../templates/README.md) for setup/conversion mechanics;
-[systems-conferences.md](systems-conferences.md) owns systems argument/evaluation.
+[systems-conferences.md](sections/systems-conferences.md) owns systems argument/evaluation.
 Submission or publication requires a separate user instruction.

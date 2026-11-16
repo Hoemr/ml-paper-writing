@@ -1,7 +1,7 @@
 # Systems contribution and evaluation
 
 Read for systems papers or an ML-to-systems revision. Current submission policy
-is owned by [checklists.md](checklists.md), including official venue/year lookup;
+is owned by [checklists.md](../checklists.md), including official venue/year lookup;
 this file does not maintain a second deadline, scoring or page-limit table.
 
 ## A systems argument must come from the artifacts
@@ -29,7 +29,7 @@ production experience or prescribe distributed robustness for a private program.
 
 ## Format conversion
 
-Read [templates/README.md](../templates/README.md) for the conversion procedure.
+Read [templates/README.md](../../templates/README.md) for the conversion procedure.
 Reframe only supported findings for the target community. Move explanatory
 detail as the verified page budget permits; retain limitations, controls, and
 evidence necessary to assess the result. Additional experiments remain open

@@ -6,7 +6,7 @@ writing. The abstract is a self-contained argument, not a compressed contents pa
 
 Ordinary title/abstract improvement, including during full-paper work, stays in
 this route. Only an explicit request for paper-title-optimizer or its specialized
-retrieval/GEO capabilities opens [title-optimization.md](title-optimization.md).
+retrieval/GEO capabilities opens [title-optimization.md](../title-optimization.md).
 Do not import its query matrices, trend checks or visibility probes by default.
 
 ## Decide what the abstract must establish
@@ -70,35 +70,17 @@ Put concepts into the sentence where their operation becomes clear. Avoid
 requiring the reader to memorize internal labels before learning what they do.
 Keep terminology stable rather than replacing it with attractive near-synonyms.
 
-## Select boundaries without turning the abstract into a rebuttal
+## Keep the contribution in focus
 
-Apply the [shared writing standard](reviewer-guidelines.md#shared-writing-standard) first;
-use [reviewer-guidelines.md](reviewer-guidelines.md#defensive-writing-examples)
-for supporting examples. Establish the strongest supported contribution before
-limitations. Distinguish a necessary result condition from a project status
-report. A matched-schedule memory claim needs that schedule condition.
-It need not inventory every unfinished deployment study. If the abstract claims
-overall superiority, however, adverse accuracy results directly constrain it.
+Follow [writing principles](../writing-principles.md) for emphasis. State the supported
+advantage with its task, input or resource scope. Put protocol details, complete
+comparisons, adverse cases and unfinished evaluations in the body, Limitations
+or author notes. A scope phrase keeps the claim precise and readable.
 
-Do not cherry-pick a favorable subset as overall performance. When accuracy
-changes sign across tasks, report the heterogeneity for an accuracy claim.
-When a cost benefit and accuracy trade-off jointly define the contribution,
-present both. A smaller cost number cannot silently stand for equal quality.
-Neither overlap of intervals nor a non-significant test establishes equivalence.
-
-Point estimates changing direction across tasks support a description of those
-observed estimates. They do not alone establish a task-by-method interaction,
-reliable task-dependent usefulness or an explanation for the difference.
-
-State established operations and observations directly; qualify the specific
-unproven inference. Avoid blanket "may possibly" language that weakens even
-known facts. Do not use caution words as substitutes for explaining evidence.
-
-Do not end every abstract with a list of unmeasured benefits. If an unsupported
-speed claim has been removed, an abstract clearly limited to measured peak
-memory need not append a separate speed disclaimer. Keep that boundary when
-the selected wording still implies a speed or general efficiency claim. Prefer
-a supported contribution or finding as the ending when the argument permits.
+Choose a headline number because it establishes the central contribution.
+When the claim is a quality/cost trade-off, identify both quantities. Give
+established operations and observations directly and keep a prospective
+explanation identifiable. End on the supported capability or understanding gained.
 
 ## Draft, compress, then read backwards
 
@@ -152,7 +134,7 @@ title the finding; a benchmark title what capability it measures. The method
 brand can support identification without replacing that information.
 
 For a learning-theory or theoretical-computer-science paper, read
-[theory-title-guidance.md](theory-title-guidance.md). It gives a dated COLT/STOC
+[theory-title-guidance.md](../theory-title-guidance.md). It gives a dated COLT/STOC
 title-corpus reference, theory-specific claim gates and compact structures.
 Venue-matched evidence takes precedence over generic title-length heuristics.
 

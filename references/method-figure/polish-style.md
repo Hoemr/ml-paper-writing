@@ -191,6 +191,11 @@ whitespace / stroke-weight — the hero stacks at least two (e.g. 1.5–2× area
 the only 1.7pt stroke + the only saturated header). One lever alone reads as
 accident.
 
+This hero rule is for overview/showcase compositions. In a matched algorithm
+comparison, preserve comparable rows and shared structure; emphasize the
+changed field locally. See [experience 2](comparison-figures.md) before adding
+a larger, more detailed proposed-method panel.
+
 **Cover tests.** (1) Cover the caption — the claim must still be readable.
 (2) Cover any panel — the figure must lose information no other panel
 carries; if nothing is lost, merge or delete the panel. (3) Delete test —

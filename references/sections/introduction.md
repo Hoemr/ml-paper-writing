@@ -5,7 +5,7 @@ possible, which precise step remains and how this paper advances it. It does
 not need a grand field history, a manufactured failure of prior work or a fixed
 number of paragraphs.
 
-Apply the [shared writing standard](reviewer-guidelines.md#shared-writing-standard):
+Apply [writing principles](../writing-principles.md#strength-centered-story):
 establish the contribution before limitations, make the demonstrated advantage
 explicit and use the strongest evidence to choose the comparison frame.
 
@@ -26,7 +26,7 @@ contribution is a controlled distinction, a counterexample or a resource, let
 that be the contribution. Do not relabel it as a new algorithm or pretend prior
 work universally fails.
 
-Use [research-routes.md](research-routes.md) to choose the progression appropriate
+Use [research-routes.md](../research-routes.md) to choose the progression appropriate
 to the paper. Establish the actual unresolved question or trade-off before the
 idea resolves it (tension-before-idea); explain the closest work's concrete
 capability before the remaining gap (credit-then-gap). Credit is factual
@@ -34,6 +34,24 @@ attribution, not ceremonial praise. Neither move requires an invented failure.
 State supported observations directly; label untested explanations or conjectures
 accurately. One paragraph should advance one central point, with evidence and
 relations around it; this is not a one-sentence/one-fact constraint.
+
+## Default method-paper progression
+
+Use the Best-Paper progression as the starting skeleton. Give each paragraph
+one message and retrieve examples for its actual function.
+
+| Move | Reader learns |
+| --- | --- |
+| Setting and credited capability | The task and the specific progress already available |
+| Gap and reason | What remains difficult, when it matters and its supported cause |
+| Insight | The observation or design principle that makes the solution plausible |
+| Method | The central operation and how its parts answer the difficulty |
+| Closest-work contrast | A named predecessor and a checkable technical difference |
+| Results and contribution | Decisive evidence and what the work changes |
+
+Adapt the route for theory, resources and empirical analysis using
+[research routes](../research-routes.md). Keep the progression coherent within
+the requested scope.
 
 ## Organize by reader needs
 
@@ -48,9 +66,8 @@ direction. Depending on the actual evidence, an opening about learning token
 credit from sequence-level feedback can establish a real problem. Do not invent
 that problem for a manuscript whose contribution addresses something else.
 
-A question, observation, practical constraint or clearly contextualized
-contribution can all open an introduction. No compulsory hook or question mark
-is required. Define a task before burying it in notation and internal names.
+Use a concrete setting, observation, practical constraint or contextualized
+contribution to open the introduction. Define a task before burying it in notation and internal names.
 
 ### Explain existing capabilities fairly
 

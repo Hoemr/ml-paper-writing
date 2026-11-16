@@ -1,138 +1,98 @@
 ---
 name: ml-paper-writing
-description: Draft, revise and audit ML/AI, theoretical computer science and systems papers from manuscripts, code and evidence. Supports section writing, complete reference audits (check-ref), venue conversion and TikZ method figures with mechanical and independent visual QA. Title retrieval optimization and citation-growth recommendations require explicit requests.
+description: Draft, substantially revise or assess ML/AI, theory and systems papers from research evidence. Includes section editing, check-ref citation audits, method diagrams and venue conversion. Routes writing through Best-Paper argument design and function-matched exemplars.
 license: MIT base; CC BY 4.0 adapted Best-Paper material (see NOTICE)
 metadata:
-  version: 3.6.0
+  version: 4.0.3
   author: Orchestra Research; personal workflow revision
 ---
 
 # ML paper writing
 
-Develop a paper around what the research enables or establishes. Explain the
-problem, central idea, evidence and its meaning in the requested language,
-preserving the author's decisions and the study's actual scope.
+Deliver the requested paper text or artifact. Build a persuasive, evidence-backed
+story around the central contribution using the integrated Best-Paper approach.
 
-## Select the task and its scope
+Apply the [foundational anti-defensive requirement](references/writing-principles.md#foundational-anti-defensive-writing-requirement)
+throughout every writing decision, including claim selection, organization,
+drafting, revision, shortening, experiment presentation and final review.
 
-Determine these from the request and materials, without asking the author to
-repeat known information. Task and scope are separate:
+## Choose the task
 
-| Task | Work to complete |
+Choose one primary row from the user's request. Read that workflow, identify
+the target section and paragraph role below, and read the matching section guide.
+Each workflow links to its required instructions and completion conditions.
+
+| User request | Read and execute |
 | --- | --- |
-| Draft from research materials | Develop the argument and finish all requested, supported sections. An outline is intermediate unless only planning was requested. |
-| Revise an existing manuscript | Diagnose concrete problems, preserve effective passages and author decisions, and revise within scope. |
-| Read-only assessment or draft comparison | Locate issues and explain choices without overwriting sources. |
-| Figure, format conversion or submission preparation | Follow that artifact's route without expanding to unrelated prose or research. |
+| Draft from research materials, 写初稿 | [Draft](references/workflows/draft.md) |
+| Rewrite, polish, reorganize, 修改论文、润色、重写引言 | [Revise](references/workflows/revise.md) |
+| Diagnose quality, compare drafts, 评价、比较版本 | [Assess](references/workflows/assess.md) |
+| Method overview, mechanism, Figure 1, 方法示意图、改图 | [Method figure](references/workflows/figure.md) |
+| Check-ref, verify references, 核查引用 | [Reference audit](references/workflows/reference-audit.md) |
+| Venue conversion, template or submission preparation, 转格式 | [Template workflow](templates/README.md) and [venue checks](references/checklists.md) |
+| Explicit retrieval/GEO/title-discovery optimization | [Title optimization](references/title-optimization.md) |
 
-**Partial** is the default scope for an unspecified edit: the requested section
-and directly affected interfaces. **Full** means a complete draft or
-whole-manuscript revision was requested. Read the writing guide and style
-conventions completely for full scope, plus relevant section/artifact routes.
-For partial scope read only relevant guidance. An abstract revision does not
-automatically authorize rewriting the entire paper.
+Mixed requests execute the needed artifact workflows alongside the primary one.
+Use partial scope for a named passage or section. A complete draft or
+whole-manuscript revision uses full scope. Infer language and current sources
+from the user's materials.
 
-Full manuscript scope includes every bibliography entry and citation occurrence;
-partial edits check new, changed and directly affected references. The optional
-title-optimization route requires specific opt-in, including in a generic full
-skill run. See [workflow activation](references/writing-guide.md#workflow-activation)
-for coverage, exclusions and missing-input handling.
+## Select the section
 
-## Core principles
+Resolve this automatically from the requested edit and manuscript context.
+Privately identify **section → paragraph job → requested improvement → guide**.
 
-- Organize around one central question and a ranked contribution. Methods,
-  analyses, resources, theory and empirical findings need not claim equal
-  novelty. Choose a narrative matching the actual research type.
-- Preserve objects, assumptions, budgets, units, denominators, uncertainty,
-  adverse findings and substantive limitations. Separate proposed designs,
-  implemented variants, measured behavior, analytical guarantees and candidate
-  explanations.
-- Apply the shared writing standard below throughout drafting and revision.
-  Build the narrative around the strongest supported contribution; do not turn
-  the paper into a work report, experiment diary or self-audit.
-- Preserve current author decisions and successful passages. Do not restore
-  explicitly deleted rhetoric elsewhere, invent failed attempts or impose
-  sentence counts, paragraph recipes or rewrite quotas.
-- Keep terminology consistent across prose, equations, algorithms, figures and
-  appendix. Numerical agreement alone is not semantic agreement.
-- Verify citation identity and specific support. Never fabricate results,
-  references, experiments, proof steps, disclosures or resource access.
-- Inspect source-control status when a repository exists, protect unrelated
-  changes, and preserve a recoverable baseline for substantial edits. Follow
-  the manuscript, user and current official venue rules over local defaults.
+1. Use the user's intended destination section when one is specified. Otherwise
+   inspect the enclosing heading/subheading, source file and adjacent paragraphs.
+2. For an unlabeled excerpt, infer its role from the surrounding argument and
+   content. A sufficient local context supports proceeding directly. State a
+   brief working assumption when the section remains ambiguous and affects the edit.
+3. For a multi-section edit, assign each passage its own guide and synchronize
+   the directly affected interfaces. A combined Results/Discussion section can
+   use both guides for the respective paragraph jobs.
+4. For substantive edits, read the selected guide's procedure, examples and
+   completion checks. Tailor detail, evidence and rhythm to the paragraph's role
+   inside that section. Isolated grammar corrections use the local workflow path.
 
-## Shared writing standard
+| Located or requested section | Writing job to adapt to | Detailed guide |
+| --- | --- | --- |
+| Title/Abstract、标题/摘要 | Select the central advance, concise mechanism and headline evidence | [Abstract and title](references/sections/abstract-and-title.md) |
+| Introduction、引言 | Earn the gap, motivate the idea, position the closest work and establish promises | [Introduction](references/sections/introduction.md) |
+| Related Work、相关工作 | Organize technical relationships and attribute the precise distinction | [Related work](references/sections/related-work.md) |
+| Method/Theory、方法/理论 | Explain the mechanism, equations, assumptions and justified properties | [Method](references/sections/method-writing.md) |
+| Experiments/Results、实验/结果 | Make comparisons interpretable and connect findings to the paper's questions | [Experiments and results](references/sections/experiments-results.md) |
+| Discussion/Limitations、讨论/局限 | Interpret consequences, competing explanations and scope | [Discussion](references/sections/discussion.md) |
+| Conclusion、结论 | Close the opening promise with the supported answer and consequence | [Conclusion](references/sections/conclusion.md) |
+| Systems paper、系统论文 | Also connect workload, bottleneck, implementation and end-to-end evaluation | [Systems guidance](references/sections/systems-conferences.md) |
 
-Read [reviewer-guidelines.md](references/reviewer-guidelines.md#shared-writing-standard)
-for every prose drafting or revision task. It owns the strength-centered narrative,
-treatment of unfavorable evidence and meaning-equivalence checks, and takes
-precedence over section examples. Preserve its standards when moving guidance.
+A mechanism preview within Introduction uses the introduction guide and the
+paragraph's motivating role. A mechanism definition within Method uses the
+method guide and its reproducibility requirements. Likewise, a result in an
+abstract selects headline evidence, while its Results paragraph explains the
+comparison and readout. Match exemplars to this specific paragraph job.
 
-## Working sequence
+## Instruction ownership
 
-1. **Establish source and argument.** Read current materials, author decisions
-   and result sources. Identify the question, central advance and decisive
-   evidence. Use [evidence-workflow.md](references/evidence-workflow.md) for
-   multi-source or full-paper work; a sentence edit needs local context only.
-2. **Choose the reader's route.** Follow [writing-guide.md](references/writing-guide.md).
-   Read the requested section's owner in the route table, including its writing
-   procedure and examples; a routing summary alone is not the section guidance.
-   Use the integrated argument-design route for substantial drafting; connect
-   paragraph purposes and evidence before polishing. Planning can remain internal;
-   deliver finished prose when requested and supported.
-3. **Draft or revise.** Apply the shared writing standard in every section.
-   Complete independent sections despite local gaps elsewhere. Resolve
-   conflicts through designated sources; ask concrete
-   scientific questions when needed. Keep queries outside paper prose, except
-   clear markers in an explicitly unfinished working draft.
-4. **Review meaning and expression.** Check the shared writing standard; use
-   [reviewer-guidelines.md](references/reviewer-guidelines.md) for supporting
-   examples and meaning checks in prose rewrites. Compare with evidence and
-   author intent, then synchronize affected artifacts.
-5. **Verify and deliver.** Use the delivery audit below. Return the actual draft
-   or files and a concise account of material changes, checks and gaps.
-
-## Routes and ownership
-
-| Task | Owner of detail |
+| Question | Single owner |
 | --- | --- |
-| Shared narrative and anti-defensive writing, all sections | [reviewer-guidelines.md](references/reviewer-guidelines.md#shared-writing-standard); takes precedence over section-level advice |
-| Argument design, contribution routes and calibrated claims | [narrative-design.md](references/narrative-design.md), [research-routes.md](references/research-routes.md), [claim-calibration.md](references/claim-calibration.md) |
-| Optional award-paper exemplars and corpus-relative metrics | [bestpaper/README.md](references/bestpaper/README.md); descriptive aids, not universal gates |
-| Complete drafting, argument, research types, section writing, discussion | [writing-guide.md](references/writing-guide.md) |
-| Title/abstract selection, drafting and compression | [abstract-and-title.md](references/abstract-and-title.md); for theory-paper title wording, also use [theory-title guidance](references/theory-title-guidance.md) |
-| Introduction logic, closest work, gap and contribution promises | [introduction.md](references/introduction.md) |
-| Related work organization, comparison and closest-predecessor attribution | [related-work.md](references/related-work.md) |
-| Method explanation, equations, state/information boundaries and theory | [method-writing.md](references/method-writing.md) |
-| Experimental setup, main comparisons, ablations and result narration | [experiments-results.md](references/experiments-results.md) |
-| Conclusion, supported implications and final promise check | [conclusion.md](references/conclusion.md) |
-| Evidence, implementation trace, source updates and bilingual synchronization | [evidence-workflow.md](references/evidence-workflow.md) |
-| Scientific review, supporting wording examples, author voice and equivalence | [reviewer-guidelines.md](references/reviewer-guidelines.md), under the shared writing standard |
-| Notation, tables, experimental captions, algorithms and punctuation | [style-conventions.md](references/style-conventions.md) |
-| Pseudocode package recipes and examples | [algorithms.md](references/algorithms.md) |
-| Citation identity, support, attachment and audit routing | [citation-workflow.md](references/citation-workflow.md) |
-| Full-paper or explicitly requested existing-reference audit | [reference-audit.md](references/reference-audit.md) |
-| Explicitly requested title/abstract retrieval optimization only | [title-optimization.md](references/title-optimization.md); never implicit in full scope |
-| Method overview, architecture/pipeline, restyle or figure audit | [figure-workflow.md](references/figure-workflow.md), including construction and independent visual QA |
-| Exact venue/year and submission requirements | [checklists.md](references/checklists.md); for STOC 2027, also read [STOC 2027 requirements](references/venues/stoc2027.md) |
-| Systems narrative and evaluation | [systems-conferences.md](references/systems-conferences.md) |
-| Template setup or conversion | [templates/README.md](templates/README.md) |
-| Provenance and source boundaries | [sources.md](references/sources.md) |
+| What to read, do and deliver for this task? | Selected workflow |
+| What writing approach, factual limits and task scope apply? | [Writing principles](references/writing-principles.md) |
+| How should the paper's argument work? | [Argument design](references/argument-design.md) |
+| How is a particular section written? | Selected section guide |
+| Did the edit preserve meaning and finish the task? | [Meaning check](references/checks/meaning-equivalence.md) and [delivery](references/checks/delivery.md) |
 
-Load relevant modules, not the whole library for every task. Method-figure
-construction remains self-contained in its existing route. Do not pass a paper
-through successive whole-text rewrites by several tools.
+Use the integrated [writing principles](references/writing-principles.md) as
+the common rule entry. Argument design and section guides apply those principles
+to their specific tasks. Explicit author and current venue requirements govern
+the requested artifact. The selected figure workflow owns diagram QA.
 
-## Quality gates and delivery
+For substantive drafting or rewriting, execute the full path
+**match paragraph exemplars → study information order and rhythm → write →
+check scientific meaning**. The selected workflow supplies the actual commands.
+A spelling or isolated grammar correction uses its local path.
 
-Check scientific meaning, the shared writing standard, section quality,
-cross-component agreement, citation identity/support and affected layout. For
-full-paper work use the [delivery audit](references/evidence-workflow.md#quality-gates-and-delivery-audit);
-small edits need a short verification note. Missing material means incomplete
-coverage. Report unperformed checks and precise unresolved assumptions.
-
-Method figures require standalone source, PDF/PNG, a design contract, no unresolved
-HARD findings, warning triage and independent visual evidence under the figure route.
-Use fresh-context prose review when available and permitted; otherwise name the
-separate self-review accurately. Complete requested corrections, then stop. Writing
-does not authorize new experiments, retraining, submission, upload or correspondence.
+Supporting resources have specific uses. [Evidence](references/evidence-workflow.md)
+traces changed sources, [citations](references/citation-workflow.md) verifies source
+support, [artifact conventions](references/style-conventions.md) covers notation,
+tables and captions, and [algorithms](references/algorithms.md) covers pseudocode.
+Read them when the requested artifact needs them.
