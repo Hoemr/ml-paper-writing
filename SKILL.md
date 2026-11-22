@@ -1,6 +1,6 @@
 ---
 name: ml-paper-writing
-description: Draft, substantially revise or assess ML/AI, theory and systems papers from research evidence. Includes section editing, check-ref citation audits, method diagrams and venue conversion. Routes writing through Best-Paper argument design and function-matched exemplars.
+description: Draft, substantially revise or assess ML/AI, theory and systems papers from research evidence. Includes formal mathematical proof writing and review, section editing, check-ref citation audits, method diagrams and venue conversion. Routes writing through Best-Paper argument design and function-matched exemplars.
 license: MIT base; CC BY 4.0 adapted Best-Paper material (see NOTICE)
 metadata:
   version: 4.0.3
@@ -15,6 +15,11 @@ story around the central contribution using the integrated Best-Paper approach.
 Apply the [foundational anti-defensive requirement](references/writing-principles.md#foundational-anti-defensive-writing-requirement)
 throughout every writing decision, including claim selection, organization,
 drafting, revision, shortening, experiment presentation and final review.
+
+Whenever drafting, deriving, reorganizing, or reviewing a formal mathematical
+proof, read and apply [Formal proof structure](references/sections/method-writing.md#formal-proof-structure)
+and check the proof against it before delivery. This is required regardless of
+the selected workflow or section, including standalone and appendix-only proofs.
 
 ## Choose the task
 

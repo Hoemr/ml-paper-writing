@@ -152,6 +152,42 @@ setup from per-query cost, training from inference, and theoretical operation
 counts from measured latency or memory. Do not silently omit a material
 precomputation or recurring update.
 
+## Formal proof structure
+
+Organize each proof as **roadmap → linked derivation blocks → conclusion**
+(总—分—总). This is the structure of an individual proof, not a requirement
+to rename appendix sections or insert literal step headings. A short proof can
+use this structure without splitting into separate paragraphs.
+
+1. **Open with the target and route.** State what must be shown and identify
+   the key intermediate result or proof idea. Do not repeat the full statement
+   if it is already visible.
+2. **Split by intermediate goal.** Give each block one mathematical job and
+   make its output the input to the next block. Start a new block when the
+   goal changes, not for every algebraic operation.
+3. **Group routine transformations.** Put substitutions, expansions, and
+   simplifications that serve one goal into one aligned display when useful.
+   Explain the non-obvious transitions together, in order, next to the display;
+   annotate a specific equality or inequality if its justification would
+   otherwise be ambiguous.
+4. **Keep the conditions that make each step valid.** State them where they
+   are used, especially when changing a measure or conditioning event,
+   exchanging limits and integrals, applying a bound, or moving from empirical
+   to population quantities. Compress the presentation, not the argument.
+5. **Close the original claim.** Show how the intermediate results, or all the
+   separately proved cases, yield the stated conclusion under its original
+   assumptions. Do not introduce a new assumption or stronger claim at the end.
+
+Before delivery, check that each block has a justified input and a named or
+clearly identifiable output, every nontrivial transition retains its premises,
+and the last step establishes exactly the claim. If a gap cannot be resolved
+under the stated assumptions, flag it rather than hiding it in a compressed
+derivation. For appendix-only work, leave the main text unchanged.
+
+For a worked layout, see [MVP, Appendix A.3, Eqs. (26)–(29)](https://arxiv.org/pdf/2602.00834v4#page=20):
+Eq. (28) groups the steps identifying one variance term, and Eq. (29) puts it
+back into the bound. Borrow the organization, not the problem-specific steps.
+
 ## Synthetic worked method passage
 
 Premises only: a fixed document index contains embeddings \(d_i\); a trainable
