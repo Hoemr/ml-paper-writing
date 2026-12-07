@@ -49,10 +49,15 @@ A well-written paper is not automatically evidence for this manuscript's claim;
 a published example is not a current author-instructions document.
 
 For a compound claim, identify which source supports which proposition and under
-what setting. Cite original methods, datasets, direct predecessors and necessary
-older work rather than replacing them to meet a recency or prestige quota.
-This paper's measured effects come from its own results, not an external
-mechanism paper.
+what setting. Avoid bundled citations of three or more works at the end of a
+clause when the clause enumerates distinct methods, datasets, benchmarks or
+phenomena; split each citation to follow the specific item it supports (for
+example, `GSM8K~\citep{...}, MATH-Hard~\citep{...}` or
+`pair quality~\citep{...}, corpus mixtures~\citep{...}`), preserving all
+references while keeping attribution one-to-one. Cite original methods,
+datasets, direct predecessors and necessary older work rather than replacing
+them to meet a recency or prestige quota. This paper's measured effects come
+from its own results, not an external mechanism paper.
 
 After splitting a sentence, shortening an abstract or moving a paragraph, check
 that citations still attach to the same claims. A joint citation after a

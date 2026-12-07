@@ -67,24 +67,29 @@ every paper or generate questions by renaming experiment headings.
   further optimization when that control distinguishes its contribution.
   Avoid generic questions such as whether the method is "effective" when the
   contribution concerns a more specific change in behavior or resources.
-- **Keep one central inquiry per RQ.** Prefer a short, direct question. Move
-  model and dataset inventories, feedback sources, metrics, protocol details
-  and secondary variation questions into setup or subsection introductions,
-  unless one is essential to defining the claim or comparison. Do not remove a
-  defining condition merely to shorten the wording. An RQ should not read like
-  a complete experimental plan.
+- **Keep one central inquiry per RQ.** Prefer a short, direct, plain-language
+  question that is dataset-agnostic so readers can grasp what is being tested
+  without decoding internal jargon. Move model and dataset inventories,
+  feedback sources, metrics, protocol details and secondary variation questions
+  into setup or subsection introductions, unless one is essential to defining
+  the claim or comparison. Do not remove a defining condition merely to shorten
+  the wording. An RQ should not read like a complete experimental plan.
 - **Allow the evidence to determine the answer.** "Can X improve Y?" can test an
   improvement claim; "How does X affect Y?" or "What does X add beyond Z?" can
   accommodate mixed effects. Avoid wording that presupposes universal gains,
   causality, generalization or sustained improvement beyond what the design can
   examine. Do not present questions distilled after experiments as preregistered
   or originally hypothesized without records.
-- **Present the questions compactly.** A brief lead-in such as "We organize our
-  experiments around the following research questions:" is sufficient. For a
-  short set, an inline paragraph with bold RQ labels and italic question text
-  can provide a compact reading hierarchy. Use a list when it improves scanning,
-  and follow the author's preference and venue style. Neither three questions
-  nor a particular layout is a universal requirement.
+- **Present the questions compactly and close each with a direct answer.** A
+  brief lead-in such as "We organize our experiments around the following
+  research questions:" is sufficient. For a short set, an inline paragraph with
+  bold RQ labels and italic question text can provide a compact reading
+  hierarchy. Use a list when it improves scanning, and follow the author's
+  preference and venue style. Neither three questions nor a particular layout
+  is a universal requirement. At the end of each RQ subsection, add a concise
+  one- or two-sentence takeaway (for example, `Answer to RQk.`) that directly
+  answers the question without re-listing fine-grained numbers or dataset
+  details.
 
 Before finalizing, check that the RQs cover the central empirical claims, each
 has an identifiable answer in the results, and their wording preserves the

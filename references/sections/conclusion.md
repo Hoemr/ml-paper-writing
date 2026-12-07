@@ -32,10 +32,12 @@ introduction's motivation. Explain the main advance in a sentence a reader
 can remember. Name the decisive evidence at a higher level where useful,
 then state the supported consequence.
 
-The sequence can vary. Some conclusions need one paragraph; others need
-separate scientific and practical implications. Do not force a three-sentence
-formula, a fixed word count or a standalone Conclusion section where the
-article already ends appropriately in Discussion.
+The sequence can vary, but aim for a concise standard academic ending—typically
+6--8 sentences across one or two short prose paragraphs. Write in connected
+prose rather than bullet lists, and synthesize the takeaway at a higher level
+instead of replaying benchmark numbers from the abstract. Do not force a
+three-sentence formula, a rigid word count or a standalone Conclusion section
+where the article already ends appropriately in Discussion.
 
 Keep scope integral to the claimed result. Do not weaken all facts with
 "may" or append a list of all unmeasured properties. A central unresolved

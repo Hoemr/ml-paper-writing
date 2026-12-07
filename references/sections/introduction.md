@@ -107,10 +107,14 @@ own results.
 
 Contribution bullets are optional. If used, each should name an actual advance:
 a construction, theorem with assumptions, empirical distinction, or useful
-resource. A method paper may emphasize its methodological advance and summarize
-supporting experiments together. Do not split routine implementation choices
-into artificial novelties or dismiss a genuine empirical contribution as "only
-evaluation." "We conduct extensive experiments" is not itself a finding.
+resource. Start each bullet directly with the action or claim (for example,
+"We audit..." or "We introduce...") rather than prefixing every item with a
+bold summary label. Avoid nested parentheses such as `(A (Author, 2025) ...)`
+in running prose; use dashes or separate clauses instead. A method paper may
+emphasize its methodological advance and summarize supporting experiments
+together. Do not split routine implementation choices into artificial novelties
+or dismiss a genuine empirical contribution as "only evaluation." "We conduct
+extensive experiments" is not itself a finding.
 
 ## Make paragraphs connect through content
 

@@ -79,7 +79,13 @@ afterward. A coefficient's bound does not establish stable training.
 When rewriting mathematics:
 - Preserve equality versus approximation, expectation versus sample estimate,
   optimization variables, conditioning and stop-gradient boundaries.
-- Distinguish a mathematical identity from a new result.
+- Distinguish a mathematical identity from a new result, and attach citations
+  to classic identities (such as the score-function identity) at the exact step
+  or proposition that invokes them rather than at an ordinary definition or
+  directional derivative.
+- Avoid code-style pseudo-functions (such as `render(...)` or `concat(...)`)
+  inside displayed equations; describe procedural assembly in prose or use
+  standard mathematical notation.
 - Keep denominators and reduction order aligned with the evaluated variant.
 - Treat a changed formula or assumption as a scientific change, not polish.
 

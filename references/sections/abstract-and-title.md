@@ -69,6 +69,14 @@ evidence.
 Put concepts into the sentence where their operation becomes clear. Avoid
 requiring the reader to memorize internal labels before learning what they do.
 Keep terminology stable rather than replacing it with attractive near-synonyms.
+Aim for roughly 6--8 concise sentences when no stricter venue word limit
+applies. Keep the abstract free of undefined mathematical symbols (such as bare
+correlation variables) and disruptive parenthetical data asides, while
+retaining standard acronym definitions in parentheses (such as
+"Direct Preference Optimization (DPO)"). When contrasting complementary or
+cross-group proportions, state them symmetrically so readers do not have to
+subtract from 100\% mentally, and avoid over-repeating a single sub-benchmark
+when the evaluation covers a multi-task suite.
 
 ## Keep the contribution in focus
 

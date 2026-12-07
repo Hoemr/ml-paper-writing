@@ -63,6 +63,11 @@ and why it is true.** It is not an audit log, and it does not argue with itself.
   `>{\raggedright\arraybackslash}p{...}`, shorten headers, or reduce
   `\tabcolsep`. An unbreakable multi-centimetre cell (a macro, a long
   `\mbox`) silently pushes tables past the margin.
+- **Prefer single-column tables when they fit cleanly.** When a wide table can
+  be reorganized into a single column (`table`) without losing precision—for
+  example, by stacking model or corpus blocks under group header rows
+  (`\rowcolor{...}\multicolumn{...}`)—prefer single-column layout over `table*`
+  to save vertical space and allow side-by-side placement with adjacent floats.
 - Select columns relevant to the stated claim, retaining adverse evidence and
   controls necessary to judge it. Move supporting detail without hiding it.
 
@@ -149,6 +154,19 @@ gate for method schematics.
   See [algorithms.md](algorithms.md) for the two reference blocks, the LaTeX
   recipes for `algorithmic`/`algpseudocode`/`algorithm2e`, and
   `scripts/audit_pseudocode.py`.
+
+## Layout and hierarchy
+
+- **Keep section hierarchy shallow.** Avoid `\subsubsection` in standard
+  conference papers; use `\paragraph` or `\itemize` instead.
+- **Eliminate trailing widows and orphan overflow lines.** After compiling,
+  visually inspect rendered pages and adjust phrasing to avoid one- or two-word
+  trailing widows (aiming for paragraph-ending lines around 60--85\% of column
+  width) and to prevent a section or main body from spilling just 1--3 lines
+  onto an otherwise empty page.
+- **Keep short display blocks intact.** Wrap inline prompt excerpts, rubric
+  templates or short rule quotes in `minipage` (or a compact two-column box in
+  the appendix) so they do not split awkwardly across a column break.
 
 ## Prose authority
 
