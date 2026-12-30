@@ -1,5 +1,28 @@
 # Citation identity and claim support
 
+## Claim coverage
+
+Cite every claim that does not originate in the current paper. Start with the
+prose, including captions, tables, footnotes and appendices within scope.
+
+1. Split each sentence into checkable claims. For every external premise,
+   background fact, application, borrowed definition or identity, prior method,
+   dataset, empirical finding or assertion about a field, place a verified
+   citation at the clause it supports. Familiarity does not waive attribution.
+   A nearby citation counts only for the claims the source actually establishes.
+2. Separate external premises from this paper's contributions. Connect the
+   authors' constructions, computations, proofs and measured results to their
+   definitions, reasoning or internal evidence. Cite any borrowed premise where
+   it enters. Do not assign this paper's numbers to a predecessor.
+3. Scan for claims with no source as well as for citations with inadequate
+   support. Resolve gaps during authorized drafting or report the exact location
+   and missing evidence under [incomplete support](#incomplete-support).
+   A clean citation-key check cannot establish claim coverage.
+
+Where a venue forbids citations, keep that passage focused on the paper's own
+question, contribution and evidence. Move necessary external claims to a
+citation-permitting section and cite them there.
+
 ## Add a reference
 
 1. Search a suitable index (Semantic Scholar, OpenAlex, Crossref, arXiv) or an
@@ -81,8 +104,8 @@ For full drafting/revision, audit the final manuscript's complete bibliography
 and every citation occurrence, including retained references. Verified corrections
 may be implemented under the writing task's existing edit scope, then recheck
 affected entries and occurrences. A stand-alone audit remains read-only.
-Local prose editing checks only new/changed/directly affected references and
-claim attachments; it does not trigger a full bibliography audit. An explicit
+Local edits check all claims in the edited passage and directly affected
+references, without expanding to a full bibliography audit. An explicit
 user exclusion takes precedence and is recorded in coverage.
 
 Official API links and source provenance live in [sources.md](sources.md).

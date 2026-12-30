@@ -47,6 +47,23 @@ and why it is true.** It is not an audit log, and it does not argue with itself.
 
 ## Tables
 
+Apply `layout.table_layout` to every table, including the appendix. Compare the
+printed size of table bodies side by side. A shared `\small` can yield different
+sizes after `\resizebox`. Prefer reflowing headers and adjusting `\tabcolsep`
+before scaling. For a full measure, use `\linewidth` within the float, e.g.
+`\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}`. Compare the
+ends of the top and bottom rules with the surrounding text edges. Keep a
+deliberately narrow table centered if stretching it would obscure the grouping.
+
+For adjacent grouped headers spanning columns 2–3 and 4–5, use
+`\cmidrule(lr){2-3}\cmidrule(lr){4-5}` with `booktabs` when permitted.
+Check both spans against the labels and data, counting the stub column.
+Do not add grouping rules to a simple header.
+
+For the main comparison, apply the ranking and highlighting rules in
+[author preferences](../author-preferences.json). Verify metric directions,
+ties, eligible rows, the actual primary numbers and the rendered colors.
+
 - **Capitalise prose header cells.** "Stage", "Consumed", "Avg. 7-bench" — not
   "stage", "consumed". Apply to appendix tables too, while retaining mathematical
   symbols and case-sensitive dataset or split identifiers.
@@ -73,15 +90,37 @@ and why it is true.** It is not an audit log, and it does not argue with itself.
 
 ## Mathematical statements
 
-- Name a theorem, lemma, or proposition with a short mathematical noun phrase,
-  such as “Baseline invariance,” “Bounded credit,” or “Score identity.” State
-  conditions, scope, and conclusions in the statement, not a sentence-length
-  title. Earlier-variant provenance belongs in surrounding prose.
+Apply `layout.equation_layout` at final column width. Leave room for the
+number on its intended row. If it shifts down or touches the expression,
+break before a complete term. In `align` put `&` before the relation and
+indent a continuation at the same alignment point. For example, with one
+number for the whole expression,
+
+```latex
+\begin{align}
+  L(\theta) &= L_{\mathrm{data}}(\theta)
+              + \lambda R(\theta) \notag\\
+            &\quad {}+ \beta D(\theta). \label{eq:loss}
+\end{align}
+```
+
+Keep a sign with its term, a coefficient with its factor, and function
+arguments, fractions and indexed expressions intact. Use `aligned` or
+`split` inside `equation` when that preserves a shared number. Verify the
+printed tags, labels and references after reflow. Preserve unnumbered math.
+
+- Apply the [math rules](../author-preferences.json) to theorem hierarchy,
+  titles and notation. Explain a result in the preceding prose and state the
+  necessary conditions and conclusion within its formal statement.
 - Distinguish an established identity from the paper's new construction. A
   bounded coefficient does not by itself prove optimizer stability or causal
   credit assignment.
 
 ## Figures
+
+For plotted labels, numeric ticks and literal code, the [typography guide](typography/README.md)
+shows how to try the author’s optional font preference. Preserve the venue's
+body and math conventions. Check the exported PDF at its actual column width.
 
 - Method schematics and their captions: [figure.md](workflows/figure.md)
   owns the built-in construction and QA workflow, with supporting resources in
@@ -90,6 +129,12 @@ and why it is true.** It is not an audit log, and it does not argue with itself.
   when available. Preserve data and uncertainty, label units and comparisons,
   and follow the venue's caption style. A mechanism diagram need not invent
   numerical results to earn its place.
+
+For each figure and table apply the [visible-label checks](checks/displays.md).
+Verify ownership, direction or target in the rendered artifact. Descriptive axes
+only need their meaning and units. For comparisons, check that the legend
+actually links to each relevant mark. Test contrast, final-size math and spacing
+on the page. Remove unused margins before shrinking content.
 
 ### Experimental captions and appendix interfaces
 
@@ -157,13 +202,18 @@ gate for method schematics.
 
 ## Layout and hierarchy
 
+- For `layout.texttt`, inspect line endings on both sides of each inline
+  `\texttt`, including captions and cells. A long literal can push past the
+  margin or stretch the preceding line. Rephrase nearby prose or place
+  `\allowbreak` after an existing separator, e.g. `\texttt{src/\allowbreak model.py}`.
+  Check the printed literal for unintended spaces, hyphens or changed spelling.
 - **Keep section hierarchy shallow.** Avoid `\subsubsection` in standard
   conference papers; use `\paragraph` or `\itemize` instead.
-- **Eliminate trailing widows and orphan overflow lines.** After compiling,
-  visually inspect rendered pages and adjust phrasing to avoid one- or two-word
-  trailing widows (aiming for paragraph-ending lines around 60--85\% of column
-  width) and to prevent a section or main body from spilling just 1--3 lines
-  onto an otherwise empty page.
+- Apply the [author's layout rules](../author-preferences.json) to the rendered
+  PDF. Run the [offline checks](checks/offline.md), inspect each affected column
+  and review the following pages until pagination stabilizes. Distinguish
+  short tails, lines stranded across boundaries and stretched float spacing.
+  Rephrase or reposition floats without changing the submission template.
 - **Keep short display blocks intact.** Wrap inline prompt excerpts, rubric
   templates or short rule quotes in `minipage` (or a compact two-column box in
   the appendix) so they do not split awkwardly across a column break.
@@ -183,8 +233,8 @@ cross-references, tables, captions, algorithms and layout checks.
 3. For citation identity, metadata, support and failure handling, follow only
    [citation-workflow.md](citation-workflow.md). Check consistency of the changed
    claims across abstract, body, figures and conclusion.
-4. Render representative main-text pages and every appendix page affected by
-   display or float edits. Inspect at readable size for column overlap, line
+4. Render all pages for a full revision, or all pages affected by a local
+   edit, including later pages that reflow. Inspect at readable size for column overlap, line
    numbers crossing text, clipped equations, and replacement glyphs. Inspect
    source encoding separately: layout collisions can look like corrupted text.
    Full-width displays inserted into line-numbered two-column proofs deserve

@@ -1,12 +1,43 @@
-# Method figures: narrative, TikZ construction and QA
+# Figures, plots and visual verification
 
-Method schematics for machine-learning papers, authored as TikZ and gated
-mechanically before delivery.
+## Choose the source by what the panel claims
 
-This is the self-contained method-figure module of ml-paper-writing. It includes
-construction rules, templates, visual references and mechanical checks; no
-separate figure skill is required. Read this module for method diagrams only.
-Measured plots use the plotting route in style-conventions.md.
+1. Identify the input, operation, comparison and output. Sketch the shortest
+   visual path across them. For an unfamiliar operation, follow one concrete
+   sample, coordinate or group through the calculation. Avoid invented names
+   in panel titles. Cover the caption and check whether the difference is visible.
+2. For measured results, drive the plot from the same records as the paper.
+   Keep the plotting code, data selection, units, transforms, axis limits and
+   aggregation. For a model example verify the split, example ID and fitted
+   assignment before choosing colors. Keep display order distinct from learned
+   order. Never infer a measurement from decorative art.
+3. Mark illustrations and simulations clearly. In mixed figures record which
+   panels are illustrative and which are measured. Choose an appropriate
+   source format for the requested output. Preserve the user's editable
+   originals. Apply the construction runner and TikZ-specific rules below
+   only to TikZ. Other backends use their own export plus the same final review.
+4. Check the [actual labels](../checks/displays.md) and [panel sources](../checks/results.md).
+   Render at final column width, check math types, legend membership, ticks,
+   clipping, adjacent white space and the caption. For a dual axis identify
+   the value and direction on each side. Favor the simplest legible layout.
+   Compare the revised page with its predecessor before reporting space saved.
+   Apply `layout.figure_layout` on the manuscript page. Compare the outer
+   visible edges of the plot group, including ticks, labels and legends, with
+   both edges of the surrounding column or full text block. Trim export
+   padding and adjust panel spacing before scaling. A full-width file can
+   still look inset. Keep labels intact and preserve plot aspect ratios.
+   A palette, bar outline, colorbar orientation or exact gap belongs to the figure.
+5. Rerun the source, image, cross-reference and page checks when the example,
+   label, units or layout change. Record unverified parts explicitly.
+
+## Typography at print size
+
+For Python plots, TikZ labels and literal code, try the [font samples](../typography/README.md)
+when the venue allows. Compare at the same physical width with the existing
+style. Check minus signs, directions, operators, mathematical distinctions
+and legend fit. Inspect fonts after the paper includes the figure.
+
+## TikZ tooling
 
 Resource paths in prose and commands are relative to the ml-paper-writing skill
 root unless linked. Run the bundled QA script by its absolute path when working
@@ -27,7 +58,7 @@ mechanism/theory, or resource structure for a dataset. Let the argument and venu
 choose the position and width; Figure 1 need not be a page-one full-width teaser.
 Draw supported mechanisms using this route. Use supplied measurements for plots;
 missing results remain clearly labeled draft placeholders or author queries,
-never fabricated curves/images. Existing TikZ and visual QA remain authoritative.
+never fabricated curves/images. All figures require visual QA. TikZ figures also use the mechanical checks below.
 
 ## Narrative → design contract
 
@@ -118,6 +149,10 @@ pass the collision checker.
 That route includes a [bundled user-supplied reference PNG](../method-figure/images/role-play-judge-moderator.png);
 inspect the actual image when matching that style. For numerical selection,
 consider probabilities inside token cells rather than empty masks.
+
+For a pipeline with parallel branches, a visible intermediate object, or a
+fixed versus learned operation, see [experience 3: two-stage pipelines](../method-figure/two-stage-pipelines.md).
+Use the current paper's objects and training semantics.
 
 For a **method comparison**, read
 [experience 2: shared-pipeline comparisons](../method-figure/comparison-figures.md).
@@ -244,7 +279,7 @@ value. End with a one-line assumptions summary:
 
 > Assumptions: light palette, single-column width, 4 stages — say the word to change any.
 
-## Hard rules
+## Hard rules for TikZ
 
 Never violate. Each names the defect it prevents.
 
@@ -301,10 +336,11 @@ Stated plainly so it is not mistaken for coverage.
 | [method-figure/by-construction.md](../method-figure/by-construction.md) | Before writing any TikZ. The idioms that make a figure editable |
 | [method-figure/constraints.md](../method-figure/constraints.md) | When a rule needs justification, or you hit a defect not listed here |
 | [method-figure/ml-conventions.md](../method-figure/ml-conventions.md) | Choosing budgets, palettes, arrow semantics, and what marks frozen vs trainable |
-| [method-figure/polish-style.md](../method-figure/polish-style.md) | Every figure. The style families (flat journal vs soft card), the palette/typography/shadow kit with exact numbers, the composition laws, and the failure modes that make a figure look like default TikZ |
+| [method-figure/polish-style.md](../method-figure/polish-style.md) | TikZ designs. The style families (flat journal vs soft card), the palette/typography/shadow kit with exact numbers, the composition laws, and the failure modes that make a figure look like default TikZ |
 | [method-figure/overview-first.md](../method-figure/overview-first.md) | Figure 1, accessible method overviews, reference-inspired pastel schematics, or feedback that a figure has too many symbols or too much text |
 | [method-figure/reference-led-llm.md](../method-figure/reference-led-llm.md) | A supplied reference, rejected palette, more LLM-style graphic elements, or terminology alignment with the manuscript |
 | [method-figure/comparison-figures.md](../method-figure/comparison-figures.md) | Experience 2: shared-pipeline comparisons, aligned abstraction, linked highlights and explicit output differences |
+| [method-figure/two-stage-pipelines.md](../method-figure/two-stage-pipelines.md) | Experience 3. Parallel branches, intermediate samples, and fixed and learned modules in a point-cloud pipeline |
 | [method-figure/cv-transformer-styles.md](../method-figure/cv-transformer-styles.md) | When the user asks for ViT/Swin/Transformer/CV architecture styling, patch/token/window-attention diagrams, or a more polished CV-paper look |
 | [method-figure/venues.md](../method-figure/venues.md) | Setting the canvas width and aspect for a specific venue |
 | [method-figure/review-checklist.md](../method-figure/review-checklist.md) | Step 4, every time |

@@ -6,6 +6,13 @@ organization; notation and algorithm formatting remain in
 [style-conventions.md](../style-conventions.md), recipes in
 [algorithms.md](../algorithms.md), and diagrams in [figure.md](../workflows/figure.md).
 
+For each recurring component give its operation, inputs and formal role in the
+method before using its name in an ablation. Separate data-generating variables,
+learned quantities and tuning parameters. Trace a scalar and its enclosing vector
+through the formula, algorithm and artwork. For a deferred proof, point from the
+main text to the exact appendix location and link the proof back to its statement.
+Use the [local definitions](../checks/project.md) when they exist.
+
 ## Recover the actual method before describing it
 
 Read the research question, current method, necessary equations, diagram or

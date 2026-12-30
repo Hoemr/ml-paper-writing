@@ -3,6 +3,16 @@
 Use for rewriting, structural improvement, polish or a whole-manuscript revision.
 Deliver the revised text within the requested scope.
 
+Use [author preferences](../../author-preferences.json) within scope.
+Keep a pre-edit snapshot of the source and local dependencies when revising.
+The [offline checks](../checks/offline.md) compare the final revision to that
+snapshot. For a local correction check only applicable rules and reflow.
+
+Locate any [project record](../checks/project.md) before changing terminology
+or results. Follow renames, exclusions and changed protocols into the appendix,
+plots, tables, captions and other deliverables within scope. Reopen affected
+reviews after edits. Recheck the entire package for a formal submission.
+
 ## Select the path
 
 | Request | Execute |
@@ -10,7 +20,7 @@ Deliver the revised text within the requested scope.
 | Spelling, isolated grammar or a precise factual correction | Read local context and its source. Apply the correction and the meaning check. |
 | Substantive paragraph, section or full-paper rewrite | Read writing principles, argument design and the section guide. Follow all steps below, including exemplar retrieval. |
 | Read-only diagnosis or comparison | Execute [assessment](assess.md). |
-| Figure repair or restyle | Execute [method figures](figure.md). |
+| Figure repair or restyle | Execute [figure checks](figure.md). |
 
 ## Read for substantive revision
 

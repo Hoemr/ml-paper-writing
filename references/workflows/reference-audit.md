@@ -17,7 +17,7 @@ No separately installed skill is required.
   workflow may implement verified corrections within its existing edit scope.
   Preserve author decisions and recheck the changed entry and affected occurrences.
   Do not silently substitute another work or change the intended claim to fit it.
-- Partial edits check new, changed and directly affected references/occurrences.
+- Partial edits check all claims in the edited text and directly affected references.
   An explicit audit subset or exclusion overrides defaults; name it in the report.
 - Do not repeat completed checks with unchanged sources. Reuse metadata/abstracts
   per work, but judge each occurrence's claim separately. Changed claims need a
@@ -42,7 +42,8 @@ wrapped reference entries and expand numeric ranges. Preserve field codes and
 document contents. If the reader omits a component, disclose it rather than
 claiming full coverage. Plain text uses explicit source locations/paragraph IDs.
 
-Create two inventories before verification:
+Create three linked inventories before verification. When only a bibliography
+is supplied, report claim coverage as unavailable.
 
 1. Entries: key/number, title, complete author list when present, year,
    journal/conference, publisher, volume, issue, pages, DOI/arXiv ID, source file,
@@ -50,6 +51,11 @@ Create two inventories before verification:
 2. Occurrences: stable ID, file/section/paragraph or page, key/number, exact claim
    excerpt and the proposition/number/method/dataset being attributed. Split
    compound claims and multi-key citations; retain their shared context.
+3. External claims: read the text independently of citation markers using
+   [claim coverage](../citation-workflow.md#claim-coverage). For each external
+   claim record its location and supporting occurrence IDs. Mark a claim with
+   no applicable occurrence **missing citation**, even in a paragraph with other
+   citations. Keep this distinct from an undefined key or a misattributed source.
 
 Do not exclude citations because they appear in abstracts, experiments or
 conclusions. Reconcile totals, duplicate keys, missing references and ambiguous
@@ -143,8 +149,9 @@ Do not create an extra duplicate audit. Keep local credentials out of deliverabl
 Include the following, in the user's language:
 
 1. Scope, source files/version, date, exclusions and inaccessible components.
-2. Separate identity and support totals by status. Counts must reconcile with
-   inventories; do not merge number of works with number of citation occurrences.
+2. Reconcile entry identities, citation support and external claim coverage
+   separately. Identify uncited claims by location, excerpt and evidence needed.
+   Link covered claims to the support rows to avoid duplicating the report.
 3. Identity table for every entry: key, title, status, original versus verified
    metadata, harmless differences, index and independent source URLs, notes.
 4. Support table for every occurrence: location, key, claim excerpt, status,
@@ -160,6 +167,7 @@ Example summary columns:
 | --- | --- | --- | --- | --- | --- |
 | Reference identity | N entries | ... | ... | ... | ... |
 | Citation support | M occurrences | ... | ... | ... | ... |
+| External claim coverage | K claims | Supported | Partial | Misattributed | Missing citations and unresolved claims, counted separately |
 
 Full audit is complete only when every in-scope item has a recorded outcome.
 Unresolved evidence must remain visible; completed inventory processing does not

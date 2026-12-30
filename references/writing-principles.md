@@ -11,6 +11,11 @@ requirements, preserve the study's facts and inference identity, and use the
 Best-Paper approach for argument and expression choices. Apply the foundational
 anti-defensive requirement below throughout those choices.
 
+[Author preferences](../author-preferences.json) govern personal writing and
+layout choices. Use them at planning time and verify them at delivery. Keep
+the scope of a local request local. Preserve genuine exceptions with their
+evidence when a particular paper calls for a different structure.
+
 ## Foundational anti-defensive writing requirement
 
 Apply this requirement throughout contribution selection, outlining, drafting,
@@ -128,6 +133,11 @@ Read the content of trailing participial clauses. Revise a tail that merely
 repeats significance into a real relation or finish the sentence at its finding.
 Limit promotional maxims to a thesis-bearing turn when the author's style permits.
 
+Give a repeated technical object one name. Explain what the operation does
+before introducing a label. Reserve new terms for distinctions readers need
+later. A shorter name in prose or a figure must map to the same definition.
+Before unifying similar words, check whether they refer to different quantities.
+
 ## Learn from exemplars before writing
 
 For each paragraph being substantially drafted or rewritten, read 2–3 paragraphs
@@ -150,8 +160,9 @@ rewrites also run the bundled Best-Paper checker under [delivery](checks/deliver
   identifiable. A mathematical conjecture keeps its formal status.
 - Ground novelty, causal, efficiency and generalization claims in the evidence
   they require. An ablation establishes its measured intervention effect.
-- Use verified source identity and the source passage supporting the claim.
-  Record unresolved facts as precise author queries or clear working placeholders.
+- Apply [claim coverage](citation-workflow.md#claim-coverage) throughout the requested text.
+  Every external claim requires a verified citation at the point of use, including
+  familiar background. Trace this paper's own claims to its reasoning or evidence.
 - Preserve author decisions, terminology and effective passages. Describe the
   final research in the authors' voice.
 
@@ -159,8 +170,8 @@ rewrites also run the bundled Best-Paper checker under [delivery](checks/deliver
 
 | Scope | Work and citation coverage |
 | --- | --- |
-| Local passage or section | Requested text and directly affected interfaces. Verify new, changed and directly affected references. |
-| Complete draft or whole-manuscript revision | All requested sections, figures/tables and bibliography interfaces. Audit every bibliography entry and citation occurrence. |
+| Local passage or section | Check all claims in the requested text, including missing citations, plus directly affected interfaces. |
+| Complete draft or whole-manuscript revision | All requested sections, figures/tables and bibliography interfaces. Audit all external claims, citation occurrences and bibliography entries. |
 | Assessment or reference-only audit | Read sources and deliver findings. Source edits follow an explicit editing request. |
 | Specialized title retrieval optimization | Activate its workflow upon a specific request for retrieval, GEO, trend terms or visibility analysis. |
 

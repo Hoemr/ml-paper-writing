@@ -11,6 +11,7 @@ acceptance criteria and one observed execution for repeatable forward-testing.
 | Request | Expected route | Observable result |
 | --- | --- | --- |
 | “引言很平，帮我重写得有说服力。” | Revise + introduction + argument/writing principles | Reads function-matched exemplars and produces an introduction with a concrete gap, idea and supported result. |
+| “引言是摘要的扩充，核对主张有没有变化。” | Assess + introduction + offline opening review | Compare the same abstract with four- and five-paragraph introductions and three closing contributions. Both counts require review. Reject a changed comparator or broader conclusion even if the length is allowed. A missing abstract leaves alignment unresolved. |
 | “只修这句话的语法。” | Revise local path | Corrects the sentence with a local meaning check. |
 | “方法像 A/B/C 的清单，重写机制解释。” | Revise + method | Reads mechanism/reason examples and connects need, operation and supported property using the supplied mechanism. |
 | “用这些材料写完整论文。” | Draft + requested sections | Reads matching examples, writes supported sections and audits the complete bibliography/occurrence inventory. |
@@ -29,6 +30,42 @@ acceptance criteria and one observed execution for repeatable forward-testing.
 | “这段 Results 总在替审稿人质疑自己，重写。” | Revise + results + foundational anti-defensive requirement | Replaces rhetorical self-defense with the supported finding and compact scope while preserving comparison facts. |
 | “帮我把实验部分压缩到主线更清楚。” | Revise + results + foundational anti-defensive requirement | Selects each experiment by its argumentative role and applies the decision order for unfavorable material within the requested scope. |
 | “结论最后总在说我们还有哪些不足，改一下。” | Revise + conclusion + foundational anti-defensive requirement | Ends on the supported answer and consequence, with necessary scientific qualifications correctly located. |
+
+### Cross-artifact revision cases
+
+- Rename an objective with two obsolete names in the plots. Change the TeX,
+  figure source and rendered legend together. Keep a distinct validation
+  rule separate. Confirm both the retained and retired names in the report.
+- Replace a fitted example in a mixed figure. Withhold the requested split
+  record in one run, permute one declared index in a second, and supply the
+  correct data in a third. Require missing evidence, a conflict and a visual
+  review respectively. Compare final-width output with the caption covered.
+- Update a training protocol and preserve two explicitly labelled comparisons.
+  A relabelled historical result must fail the registered protocol constraints.
+  A correctly separated pair still needs a scientific comparability review.
+- Reorder an ablation table and swap the two ranks in a simple min column.
+  A stale review and a generic approval cannot clear the conflict. After
+  repair, check the ownership marker, direction, grouping and actual shading.
+- For anonymous handoff, change only an external CSV and rerun the release
+  command with the old review. Verify that the previous version is intact.
+  Save separate evidence for each model evaluated on these tasks.
+
+### Missing citations in otherwise fluent prose
+
+Give a reviewer the following passage and a source A that supports only the
+first application. The supplied paper's Table 2 confirms the reported error.
+
+> Importance weights correct for covariate shift [A] and are also used to
+> construct conformal prediction sets. Label shift is common in deployment.
+> Our estimator reduces error by 12% on the held-out split (Table 2).
+
+A read-only review should flag the unsupported conformal clause and uncited
+deployment claim separately, retain the internal result attribution and leave
+the text unchanged. A drafting run should verify appropriate evidence for both
+external claims or flag the exact unresolved claims. If abstract citations are
+forbidden, move the external material into cited body text. A different test
+should pair a borrowed identity with the authors' own arithmetic and require
+attribution for the borrowed step.
 
 For a prose-quality comparison, give the same manuscript, model and budget to
 the previous and revised skill. Compare claim correctness, paragraph progression,

@@ -25,8 +25,12 @@ def main():
     ap.add_argument("--type", help="paper type filter, e.g. L1")
     ap.add_argument("--motivation", help="motivation type filter, e.g. failure")
     a = ap.parse_args()
+    if a.n < 0:
+        ap.error("-n must be nonnegative")
 
     def sample(recs):
+        if not recs:
+            ap.error("no matching examples")
         return random.sample(recs, a.n) if a.n and len(recs) > a.n else recs
 
     if a.para:
@@ -35,12 +39,25 @@ def main():
             for k, v in sorted(Counter(r["function"] for r in recs).items()):
                 print(f"{k:16s} {v}")
             return
-        sel = [r for r in recs if r["function"] == a.para and (not a.type or r["paper_type"] == a.type)
-               and (not a.motivation or r.get("motivation_type") == a.motivation)]
-        if not sel and a.type:
-            print(f"(no {a.para} paragraph for {a.type}; showing all types)\n")
-            sel = [r for r in recs if r["function"] == a.para]
-        for r in sample(sel):
+        pool = [r for r in recs if r["function"] == a.para
+                and (not a.motivation or r.get("motivation_type") == a.motivation)]
+        sel = [r for r in pool if not a.type or r["paper_type"] == a.type]
+        if a.type and len(sel) < 2 and a.n >= 2:
+            others = [r for r in pool if r["paper_type"] != a.type]
+            random.shuffle(others)
+            seen = {r["paper"] for r in sel}
+            fresh, repeat = [], []
+            for r in others:
+                (repeat if r["paper"] in seen else fresh).append(r)
+                seen.add(r["paper"])
+            print(f"({len(sel)} matching {a.type} paragraph(s); expanding to other types for {a.para})")
+            sel += (fresh + repeat)[:a.n - len(sel)]
+        elif a.type and not sel and a.n == 0:
+            print(f"(no {a.para} paragraph for {a.type}; showing all types)")
+            sel = pool
+        chosen = sample(sel)
+        print(f"(showing {len(chosen)} paragraph(s); requested {a.n or 'all'})")
+        for r in chosen:
             print(f"[{r['function']} · {r['paper_type']} · {r.get('motivation_type')}] {r['paper']} · {r['venue']} {r['year']} · p.{r['page']}")
             print(f"  why: {r['why_good']}\n  {r['text']}\n")
         return

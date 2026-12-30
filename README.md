@@ -1,10 +1,24 @@
 # ml-paper-writing
 
-Version 4.0.3. Task-first paper writing with Best-Paper argument design,
+Version 5.2.0. Task-first paper writing with Best-Paper argument design,
 function-matched paragraph learning, section-specific craft and scientific checks.
 Supports ML/AI, theory and systems papers, complete reference audits, method
 diagrams and venue conversion. See [NOTICE](NOTICE) and
 [sources](references/sources.md) for provenance and licensing.
+
+## Author preferences and offline checks
+
+Edit [author-preferences.json](author-preferences.json) for personal defaults.
+Run `python3 scripts/verify_paper.py --list` to inspect them. The
+[offline guide](references/checks/offline.md) covers task scope, PDF checks,
+local evidence, status codes and regression tests. The verifier is read-only with respect to manuscript inputs.
+Use the [project record](references/checks/project.md) to bind local evidence.
+The separate [release command](references/checks/release.md) rebuilds trusted
+submission sources locally when authorized. Neither command submits work.
+
+For plots and code see the [Maple Mono examples](references/typography/README.md).
+They include local fonts for Matplotlib, LuaLaTeX and XeLaTeX under the
+[original license](references/typography/fonts/LICENSE.txt).
 
 ## Entry and ownership
 

@@ -46,6 +46,12 @@ A theoretical claim maps to statement, assumptions and proof rather than
 invented empirical fields. A resource maps to construction, coverage, access
 state and demonstrated uses. Omit irrelevant columns.
 
+Use the existing evidence map as the source for the [offline project record](checks/project.md).
+Register the actual evidence files used for review, including source audits,
+plotting inputs and scripts. Reuse records by reference. Keep old protocols
+distinguishable. If an edit changes the experiment, return to the relevant
+outputs before modifying the prose, rankings or claims.
+
 ## Trace methods to execution when needed
 
 If a method description disagrees with a result summary, inspect the relevant

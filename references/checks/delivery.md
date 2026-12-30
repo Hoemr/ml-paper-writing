@@ -3,6 +3,20 @@
 Read [writing principles](../writing-principles.md) for the writing approach,
 scientific integrity and task coverage. Execute the checks applicable to the requested artifact.
 
+## Offline author checks
+
+Run the [offline procedure](offline.md) on the final files, including the
+[actual rendered layout](../style-conventions.md#layout-and-hierarchy) when
+applicable. Recheck after fixes. Retain the report and evidence for the
+current version. A style score, a successful build or a clean list of keys
+cannot replace semantic review. Keep a partial check explicitly scoped.
+
+For a submission bundle follow [release verification](release.md). Identify
+the reviewed PDF and source archive by the receipt hashes. A changed file
+reopens the affected checks. Keep review records and excluded artifacts
+outside the submitted files. If a check is pending, label the deliverable
+as a draft and keep the previously verified version intact.
+
 ## Best-Paper prose check
 
 For a substantive English Abstract/Introduction draft or rewrite, run
@@ -34,9 +48,9 @@ sections, tables, algorithms, symbols and citation points checked.
 | Best-Paper writing | Check paragraph progression, function-matched exemplar use, information order, confident supported claims and sentence rhythm. |
 | Section quality and voice | Check each section against its detailed guide and the [expression rules](../writing-principles.md). |
 | Cross-component consistency | Changed claims agree with methods, equations, algorithms, figures, captions, tables, appendix and requested languages. |
-| Citations | Verify new/affected references and claim attachment for partial scope. Full scope uses the [reference audit](../workflows/reference-audit.md) for every entry and occurrence, with separate identity and support outcomes. |
+| Citations | Scan the requested text for [uncited external claims](../citation-workflow.md#claim-coverage) before checking existing citations. Confirm claim-level support and record remaining gaps by location. Full scope uses the [reference audit](../workflows/reference-audit.md). |
 | Source and layout | Compile affected LaTeX, resolve citations/references and overflow, and inspect final-size renders including affected appendix pages. |
-| Method figures | Follow the [figure workflow](../workflows/figure.md) for standalone source, PDF/PNG, design contract, resolved HARD findings and independent visual evidence. |
+| Figures and tables | Use the [figure workflow](../workflows/figure.md), check [visible labels](displays.md), and bind each measured panel and comparison to [actual records](results.md). Apply the TikZ checks only to TikZ. |
 | Artifact lint | For edited LaTeX run `python3 <skill-root>/scripts/lint_style.py <files> [--bib refs.bib] [--log main.log]` and triage findings under the current expression rules. |
 
 For a full manuscript or prose rewrite, use fresh-context review when delegation

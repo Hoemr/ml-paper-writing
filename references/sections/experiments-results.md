@@ -12,6 +12,13 @@ each main-text experiment should establish the claimed outcome, test the key
 mechanism, show value in the target scenario or distinguish an alternative
 explanation. Move or condense material that has no role in that argument.
 
+Identify each comparison as a baseline, full method, variant, ablation, diagnostic
+or reference. For each ablation state what was removed, retained and necessarily
+changed alongside it. Keep the unit of sampling separate from the number of
+terms in a loss. Check denominators and aggregation order from the
+[underlying records](../checks/results.md). Recheck the full display after
+renaming a component or metric. A mean win cannot establish uniform dominance.
+
 ## Recover the evaluation and each comparison's purpose
 
 Read the main claims, current experimental text, source tables/plots and the
@@ -44,7 +51,8 @@ as a mechanism or a controlled comparison as a general causal guarantee.
 
 ## Form research questions from the central claims
 
-When explicit research questions (RQs) are requested or help orient the reader,
+Apply the [author's results rules](../../author-preferences.json) to empirical
+papers, including RQ organization, tables and the opening figure. For RQs,
 derive them from the central claims in the abstract and introduction, then
 check them against the available experiments. Do not require an RQ list for
 every paper or generate questions by renaming experiment headings.
@@ -136,7 +144,7 @@ a complicated diagnostic. Do not turn unresolved comparisons into strong
 finding titles.
 
 A result paragraph needs enough design context to interpret the observation,
-the actual readout and a conclusion licensed by it. These are functions,
+the measured outcome and a conclusion licensed by it. These are functions,
 not a fixed question-method-number-caveat-template for every paragraph.
 
 ### Describe the artifact's informative feature

@@ -5,6 +5,10 @@ reader locate this contribution among the approaches that matter to its claim.
 A bibliography inventory, a list of abstracts or a performance leaderboard
 does not by itself establish that relationship.
 
+Apply the [author's opening and evidence rules](../../author-preferences.json)
+before choosing the placement, thematic groups and headings. Preserve earlier
+coverage and verify what other research groups and recent papers contribute.
+
 ## Start from the paper's question and the closest work
 
 Read the current contribution, mechanism, evaluation scope, existing

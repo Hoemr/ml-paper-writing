@@ -31,7 +31,7 @@ ERROR_PHRASES = {
     r"paradigm shift": "LLM tell", r"unlock(s|ing)? the (full )?potential": "LLM tell", r"\bseamless(ly)?\b": "LLM tell",
     r"a myriad of": "LLM tell", r"\blandscape\b": "LLM tell", r"in the realm of": "LLM tell",
     r"it is worth noting that": "filler", r"it can be seen that": "filler", r"simple yet effective": "cliché",
-    r"comprehensive experiments": "boilerplate", r"\bthis proves\b": "experiments do not prove",
+    r"comprehensive experiments": "boilerplate",
     # workflow traces
     r"\bsupplied\b": "workflow trace ('supplied')",
     r"\bprovided (results|evaluation|numbers|data|facts|input)\b|\bthe provided\b": "workflow trace ('provided …')",
@@ -39,15 +39,14 @@ ERROR_PHRASES = {
     r"according to the (input|user|notes)": "workflow trace",
     r"\[(intro|abstract|relwork|method|exp)\.[a-z\-.]+\]": "move tag left in text",
     r"→": "arrow (likely a move label) in text",
-    # disclaimers / self-undermining (not allowed in abstract or introduction)
-    r"does not (establish|imply|guarantee|isolate|prove)\b|do not (establish|imply|isolate)\b": "disclaimer (move to Limitations)",
+}
+# Placement and claim strength require review against the actual evidence.
+FRONT_WARN = {
     r"remains? to be (evaluated|tested|seen|explored)": "disclaimer (move to Limitations)",
     r"\bone limitation\b|\blimitations? of (our|this)\b|\bour (method|approach|model) (still )?(fails|is limited)\b": "limitation in abstract/introduction",
     r"\bleave [^.]* (for|to) future work\b": "future-work disclaimer",
     # defensive qualifiers about the protocol
     r"\bin our comparisons?\b|\bwithin the tested\b|\bunder the tested\b|\bin the evaluated setting\b|\bscores? (are|is) computed on\b|\bunder identical hyperparameters\b": "defensive qualifier (move to experiments)",
-    # downgraded core idea
-    r"\bour hypothesis is\b|\bwe take the view\b|\bwe conjecture\b": "core idea downgraded to a hypothesis",
 }
 NOTE_PHRASES = {
     r"\b(very|extremely|outstanding)\b": "intensifier; a number or mechanism is usually stronger",
@@ -59,6 +58,9 @@ NOTE_PHRASES = {
     r"\beliminat(e|es|ing)\b": "absolute; check the claim map",
 }
 WARN_PHRASES = {
+    r"\bthis proves\b": "check for a proof supporting this conclusion",
+    r"\b(?:does|do) not (?:establish|imply|guarantee|isolate|prove)\b": "preserve necessary scope or a demonstrated non-implication",
+    r"\bour hypothesis is\b|\bwe take the view\b|\bwe conjecture\b": "check the claim's status; preserve genuine hypotheses and conjectures",
     r"\bto the best of our knowledge\b": "only with a scoped claim",
     r"\btables? \d+ (reports|shows)\b|\btab\.\s*\d+ (reports|shows)\b": "put the claim first and cite the table",
     r"\bin our setup\b": "hedge-like phrase",
@@ -73,9 +75,11 @@ COMPARE = r"\b(outperform\w*|surpass\w*|better than|improv\w+|reduc\w+|faster|hi
 
 def strip_latex(t):
     t = re.sub(r"(?<!\\)%.*", "", t)
+    t = t.partition(r"\begin{document}")[2] if r"\begin{document}" in t else t
+    t = re.sub(r"\\(?:input|include)\s*\{[^}]*\}", "", t)
     t = re.sub(r"\\(begin|end)\{[^}]*\}", "", t)
     t = re.sub(r"\\(cite[tp]?|citep|citet|ref|eqref|label)\*?(\[[^\]]*\])?\{[^}]*\}", " [c] ", t)
-    t = re.sub(r"\\(section|subsection|paragraph)\*?\{([^}]*)\}", r"\n# \2\n", t)
+    t = re.sub(r"\\(?:title|icmltitle|section|subsection|subsubsection|paragraph)\*?(?:\[[^\]]*\])?\s*\{(?:[^{}]|\{[^{}]*\})*\}", "\n", t)
     t = re.sub(r"\\item\s*", "\n- ", t)
     t = t.replace("\\times", "×").replace("~", " ").replace("---", "—").replace("--", "–")
     t = re.sub(r"\\[a-zA-Z]+\*?(\[[^\]]*\])?\{([^{}]*)\}", r"\2", t)
@@ -187,10 +191,6 @@ def corpus_checks(path):
     return issues
 
 
-BODY_SKIP = {"disclaimer (move to Limitations)", "limitation in abstract/introduction", "future-work disclaimer",
-             "defensive qualifier (move to experiments)", "core idea downgraded to a hypothesis"}
-
-
 def line_kinds(path, n_lines):
     """Map 1-based line numbers to 'front' (abstract/introduction) or 'body' (method, experiments, …)."""
     raw = Path(path).read_text(encoding="utf-8")
@@ -208,6 +208,9 @@ def line_kinds(path, n_lines):
 
 def check(path, bank, max_words):
     lines, labels = load_lines(path)
+    heading = re.compile(r"\s*\**(?:abstract|introduction|(?:our )?(?:main )?contributions?|摘要|引言|贡献)[.:：]?\**\s*", re.I)
+    if not any(sm.words(line) and not heading.fullmatch(line) for line in lines):
+        return [("ERROR", 0, "no checkable prose found; supply the actual text, not just headings", "")]
     kinds = line_kinds(path, len(lines))
     is_body_file = path.endswith(".tex") and kinds.get(1) == "body"
     issues = []
@@ -221,14 +224,18 @@ def check(path, bank, max_words):
     if todos:
         issues.append(("NOTE", 0, f"{todos} TODO placeholder(s) remain", ""))
     if labels and not is_body_file:
-        issues.append(("ERROR", 0, f"{labels} bold paragraph label(s) in the abstract/introduction (run-in headings belong to method/experiments)", ""))
+        issues.append(("WARN", 0, f"{labels} paragraph label(s); review heading style and retain requested contribution headings", ""))
     sents = sentences(lines)
     for s, n in sents:
         low = s.lower()
         body = kinds.get(n, "front") == "body"
         for pat, why in ERROR_PHRASES.items():
-            if re.search(pat, low) and not (body and why in BODY_SKIP):
+            if re.search(pat, low):
                 issues.append(("ERROR", n, why, s))
+        if not body:
+            for pat, why in FRONT_WARN.items():
+                if re.search(pat, low):
+                    issues.append(("WARN", n, why, s))
         if sm.colon_dash_hits(re.sub(r"\[TODO[^\]]*\]|\\todo\{[^}]*\}", "", s)):
             issues.append(("ERROR", n, "dash in the text (author preference: none); use a colon, a comma, a short second sentence or parentheses", s))
         if re.search(r"\balthough\b[^.]*,\s*but\b", low):
@@ -263,6 +270,9 @@ def main():
     ap.add_argument("files", nargs="+")
     ap.add_argument("--max-words", type=int, default=60)
     a = ap.parse_args()
+    for path in a.files:
+        if not Path(path).is_file():
+            ap.error(f"file not found: {path}")
     bank = bank_ngrams()
     total_e = total_w = total_n = 0
     for f in a.files:

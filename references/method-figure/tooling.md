@@ -83,8 +83,10 @@ line crossing a label is not detected. To measure a specific connector, wrap it:
 xelatex -interaction=nonstopmode -halt-on-error figure.tex
 ```
 
-Use `xelatex` if the figure contains any non-ASCII text; otherwise `pdflatex` is
-fine and faster. Keep the engine consistent with the paper's.
+Use the manuscript engine for compatible source. For local fonts see the
+[font examples](../typography/README.md). A standalone `fontspec` figure can
+use XeLaTeX or LuaLaTeX. The TikZ QA runner compiles in a new directory with
+XeLaTeX, so pass the absolute font search directory to the runner.
 
 ## Including in the paper
 
@@ -93,8 +95,9 @@ fine and faster. Keep the engine consistent with the paper's.
 ```
 
 Never a hard-coded inch value, and never a text-bearing `\resizebox` — both
-change the effective type size silently. Better still, `\input` the
-`tikzpicture` directly so the figure inherits the paper's fonts and base size.
+change the effective type size silently. Use `\input` only when
+the engines, fonts and preambles are compatible. For a pdfLaTeX manuscript,
+include the embedded-font PDF of a separately built `fontspec` figure.
 
 ## SVG export: does not work in this environment
 

@@ -77,6 +77,7 @@ because their design rationale is recorded rather than guessed at.
 | Figure | Role | Design record |
 | --- | --- | --- |
 | `figures/method_overview.tex` | Two-branch method figure with a matched-control pair | `figures/method_overview.design.md` |
+| Point-cloud pipeline (worked description) | Two stages with an explicit handoff, a bypass, and fixed and learned components | [Experience 3](two-stage-pipelines.md) |
 
 `method_overview.design.md` is worth reading even if you never reuse the figure:
 it records the figure claim, the narrative map, the role-to-shape mapping, the

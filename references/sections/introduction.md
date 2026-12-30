@@ -1,9 +1,12 @@
 # Introduction: lead the reader from a concrete problem to a supported advance
 
 The introduction establishes why this question matters, what is already
-possible, which precise step remains and how this paper advances it. It does
-not need a grand field history, a manufactured failure of prior work or a fixed
-number of paragraphs.
+possible, which precise step remains and how this paper advances it. An
+introduction expands the argument of the abstract. For method papers, choose
+an allowed paragraph count from the [author's opening rules](../../author-preferences.json)
+to suit that argument. The gap and the observation that resolves it can each
+earn a paragraph. Keep the closing contributions and their transition separate
+from the body count.
 
 Apply [writing principles](../writing-principles.md#strength-centered-story):
 establish the contribution before limitations, make the demonstrated advantage
@@ -69,6 +72,14 @@ that problem for a manuscript whose contribution addresses something else.
 Use a concrete setting, observation, practical constraint or contextualized
 contribution to open the introduction. Define a task before burying it in notation and internal names.
 
+### Ground the motivation
+
+Choose applications that illuminate the scientific problem, including relevant
+uses beyond the experiments. Explain which quantity each application needs and
+cite its original source at that claim. Distinguish established uses of a
+quantity from evaluations of the proposed method. Apply [claim coverage](../citation-workflow.md#claim-coverage)
+to the opening motivation, problem description, gap and closest-work comparison.
+
 ### Explain existing capabilities fairly
 
 Group work by mechanism, information source, assumption or capability. Say what
@@ -105,7 +116,8 @@ evidence in a manuscript that uses cross-references. Use verified external
 citations for claims about other work; they cannot substantiate this paper's
 own results.
 
-Contribution bullets are optional. If used, each should name an actual advance:
+For method papers, close with the explicit contributions required by the
+author's opening rules. Keep them distinct when shortening. Each names an actual advance, such as
 a construction, theorem with assumptions, empirical distinction, or useful
 resource. Start each bullet directly with the action or claim (for example,
 "We audit..." or "We introduce...") rather than prefixing every item with a
@@ -169,9 +181,18 @@ only an excerpt was available.
 
 ## Reverse-check the introduction
 
+Read the abstract and introduction side by side. Locate the same task, gap,
+central insight, method, decisive evidence and scope in both. A single abstract
+sentence can motivate several paragraphs. Check the comparator, metric and
+conditions behind each headline result. An added explanation should clarify the
+claim without changing its strength. If the abstract is unavailable, report the
+missing comparison. A paragraph count alone cannot establish alignment.
+
 Read from promises back to results:
 - Does the opening problem lead to the actual contribution?
 - Are the closest work's capabilities and limitations fairly represented?
+- Does each externally sourced claim have a verified citation, including
+  background and applications in passages that originally had none?
 - Is every gap supported and no broader than the paper's answer?
 - Is the main idea understandable without the acronym or module names?
 - Does each claimed advance resolve to a method, proof, result or resource?

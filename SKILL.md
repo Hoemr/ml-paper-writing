@@ -1,9 +1,9 @@
 ---
 name: ml-paper-writing
-description: Draft, substantially revise or assess ML/AI, theory and systems papers from research evidence. Includes formal mathematical proof writing and review, section editing, check-ref citation audits, method diagrams and venue conversion. Routes writing through Best-Paper argument design and function-matched exemplars.
-license: MIT base; CC BY 4.0 adapted Best-Paper material (see NOTICE)
+description: Draft, substantially revise or assess ML/AI, theory and systems papers from research evidence. Includes formal mathematical proof writing and review, section editing, check-ref citation audits, method diagrams and venue conversion. Applies the author’s writing preferences and checks manuscripts offline. Use for 论文写作、改稿、个人规范核验、论文图表与结果溯源、PDF 排版与寡行检查、匿名投稿包验收.
+license: MIT base; CC BY 4.0 adapted Best-Paper material; SIL OFL 1.1 Maple Mono (see NOTICE)
 metadata:
-  version: 4.0.3
+  version: 5.2.0
   author: Orchestra Research; personal workflow revision
 ---
 
@@ -11,6 +11,42 @@ metadata:
 
 Deliver the requested paper text or artifact. Build a persuasive, evidence-backed
 story around the central contribution using the integrated Best-Paper approach.
+
+## Apply the author’s preferences on entry and on delivery
+
+Read [author-preferences.json](author-preferences.json) before editing. It owns
+the personal defaults for structure, theory, experiments, citations, wording
+and layout. Apply the relevant rules within the requested scope. Preserve
+truth, evidence, explicit instructions and required venue constraints. A general
+style example never overrides an applicable author rule. Retain a pre-edit
+copy with its dependencies for revision checks.
+
+Use the [offline procedure](references/checks/offline.md) on the actual final
+artifact. Run `python3 scripts/verify_paper.py --list` from this skill directory
+to see the active rules. Invoke the checker on the source for LaTeX work.
+For figures, tables, displayed math and inline code, include the applicable
+[layout checks](references/checks/offline.md#成稿对象复核) on the rendered pages.
+Check the same rules directly for other formats and disclose unavailable
+automation. A review request remains read-only. No online research is needed
+to run these checks. Unverified source support remains open.
+
+Before changing names, evidence or figures, reuse the project's [local record](references/checks/project.md).
+Trace each change through definitions, experimental protocols, figures, tables,
+supplement and delivery files. For a narrow edit, check the affected objects
+and pages. For a full revision, inspect every applicable review item. Keep
+unresolved work visible. Only describe a LaTeX submission bundle as verified
+after the [release check](references/checks/release.md) issues its receipt.
+Drafts and PDF-only requests keep their requested format and scope.
+
+For story reconstruction or theoretical exploration, use the installed
+`paper-story-polishing-2026` case library when appropriate. Load only the
+relevant paradigm and case material. Reuse this workflow for writing and final
+checks so the same governing preferences apply from either entry.
+
+**Cite every claim that does not originate in this paper.** In the requested
+scope, check claims even when they contain no citation. Place verified sources
+next to the claims they support. Follow the [claim coverage rule](references/citation-workflow.md#claim-coverage)
+for background, applications, prior results and mixed claims.
 
 Apply the [foundational anti-defensive requirement](references/writing-principles.md#foundational-anti-defensive-writing-requirement)
 throughout every writing decision, including claim selection, organization,
@@ -32,7 +68,7 @@ Each workflow links to its required instructions and completion conditions.
 | Draft from research materials, 写初稿 | [Draft](references/workflows/draft.md) |
 | Rewrite, polish, reorganize, 修改论文、润色、重写引言 | [Revise](references/workflows/revise.md) |
 | Diagnose quality, compare drafts, 评价、比较版本 | [Assess](references/workflows/assess.md) |
-| Method overview, mechanism, Figure 1, 方法示意图、改图 | [Method figure](references/workflows/figure.md) |
+| Figures, plots, Figure 1, 方法示意图、改图、数据图 | [Figure workflow](references/workflows/figure.md) |
 | Check-ref, verify references, 核查引用 | [Reference audit](references/workflows/reference-audit.md) |
 | Venue conversion, template or submission preparation, 转格式 | [Template workflow](templates/README.md) and [venue checks](references/checklists.md) |
 | Explicit retrieval/GEO/title-discovery optimization | [Title optimization](references/title-optimization.md) |
@@ -90,6 +126,9 @@ Use the integrated [writing principles](references/writing-principles.md) as
 the common rule entry. Argument design and section guides apply those principles
 to their specific tasks. Explicit author and current venue requirements govern
 the requested artifact. The selected figure workflow owns diagram QA.
+For Python or TeX plots and literal code, consult the optional
+[typography examples](references/typography/README.md) and the suggestion
+in `results.displays`. Keep font choice separate from figure correctness.
 
 For substantive drafting or rewriting, execute the full path
 **match paragraph exemplars → study information order and rhythm → write →
@@ -98,6 +137,6 @@ A spelling or isolated grammar correction uses its local path.
 
 Supporting resources have specific uses. [Evidence](references/evidence-workflow.md)
 traces changed sources, [citations](references/citation-workflow.md) verifies source
-support, [artifact conventions](references/style-conventions.md) covers notation,
-tables and captions, and [algorithms](references/algorithms.md) covers pseudocode.
+support, [artifact conventions](references/style-conventions.md) cover notation,
+tables, captions and rendered layout, and [algorithms](references/algorithms.md) covers pseudocode.
 Read them when the requested artifact needs them.

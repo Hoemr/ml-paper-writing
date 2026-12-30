@@ -225,7 +225,7 @@ Draw order is code order. The canonical stack, bottom to top:
 | --- | --- | --- |
 | Sub-preamble not read | "works standalone, dies in the paper" for `\usetikzlibrary` | Load libraries in the **main** preamble, or `\usepackage[subpreambles]{standalone}` |
 | Missing font | **Silent** — blank/tofu glyphs, no error | `grep -c "Missing character" *.log` must be 0 **[auto]** |
-| `\texttt{}` with non-ASCII | Missing glyphs | Mono fonts cover ASCII only **[auto warns]** |
+| `\texttt{}` with non-ASCII | Missing glyphs | Check the actual font's glyphs, build log and final PDF. See [typography](../typography/README.md). |
 | `bending` not loaded | Arrowheads misaligned on every curve | Always load it **[auto]** |
 | Node name with a dot | `No shape named 'pipe16'` | Alphabetic names only **[auto]** |
 | Colour *name* looped through `\foreach` | `Undefined color 'barGreen '` (trailing space) | Unroll, or loop a numeric tint instead **[auto]** |

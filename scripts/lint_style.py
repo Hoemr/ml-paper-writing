@@ -408,7 +408,8 @@ def check_log(path: Path) -> list[Finding]:
             f"{oh} Overfull \\hbox, {ov} Overfull \\vbox in this build log — "
             "compare against the previous build; a regression is a defect "
             "[style-conventions §The verification loop]"))
-    undef = re.findall(r"(?i)undefined (?:citation|reference)", text)
+    undef = re.findall(r"(?i)\bundefined\s+(?:citation|reference)s?\b|"
+                       r"\b(?:citation|reference)\s+[\x60'‘][^'\n’]+['’]\s+(?:on\s+page\s+\S+\s+)?undefined\b", text)
     if undef:
         out.append(Finding(
             path, 0, FLAG, "log-undefined",
@@ -454,6 +455,12 @@ def main() -> int:
                     help="extra artifact name/regex that must carry a citation")
     args = ap.parse_args()
 
+    for path in args.paths:
+        if not path.is_dir() and not path.is_file():
+            ap.error(f"path not found: {path}")
+    for path in args.bib + ([args.log] if args.log else []):
+        if not path.is_file():
+            ap.error(f"file not found: {path}")
     files = collect_tex(args.paths)
     if not files:
         print("error: no .tex files found in the given paths", file=sys.stderr)
@@ -478,10 +485,7 @@ def main() -> int:
     if args.bib:
         findings += check_bib(texts, args.bib)
     if args.log:
-        if args.log.exists():
-            findings += check_log(args.log)
-        else:
-            print(f"warning: build log {args.log} not found", file=sys.stderr)
+        findings += check_log(args.log)
 
     findings.sort(key=lambda x: (str(x.file), x.line, x.check))
     for fd in findings:

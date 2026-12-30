@@ -48,6 +48,9 @@ Rules for using it:
 - [ ] Not an equal-weight card grid. If panels are equal, they carry genuinely
       equal, distinct evidence, or compare methods on the same shared scaffold.
 - [ ] No large empty region (> 3 cm × 2 cm). Thin lines do not count as filling it.
+- [ ] The modules together form a roughly rectangular footprint. Align the
+      outer rows and columns, rebalance empty corners and preserve the true
+      flow. Avoid adding dummy boxes or a border to simulate a rectangle.
 - [ ] Content hull fills the canvas without crowding; the figure could not be
       substantially enlarged while keeping all routes.
 - [ ] Frames group actual stages or comparisons; whitespace and alignment handle

@@ -3,6 +3,9 @@
 The rules are in [style-conventions.md](style-conventions.md#algorithms). This
 file carries the material they are derived from.
 
+For literal source code or short API names, see [code typography](typography/README.md).
+Preserve mathematical typesetting in pseudocode, including indices and vector weight.
+
 ## Two compact reference examples
 
 MoCo (He et al. 2020), Algorithm 1, 20 lines:

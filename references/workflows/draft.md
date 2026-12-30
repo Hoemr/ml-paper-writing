@@ -3,6 +3,11 @@
 Use for a new draft, a new section or completing a manuscript from research
 materials. Deliver the requested supported prose and files.
 
+Reuse the [project record](../checks/project.md) when available. Settle
+canonical terms, symbols, comparison units and figure sources as they arise.
+Link draft claims to the actual results. Keep a draft with open checks clearly
+identified until the corresponding evidence can be verified.
+
 ## Read for this task
 
 Read [writing principles](../writing-principles.md),
